@@ -1,0 +1,2231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="LCB手持ち管理" />
+  <meta name="theme-color" content="#14151c" />
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <title>LCB Roster Tap Manager — リンバス全人格・E.G.O所持管理 & GAS連携</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --bg-base: #0f1014;
+      --bg-panel: #171820;
+      --bg-card: #1d1f29;
+      --border: #2e3140;
+      --gold: #d9a441;
+      --crimson: #c93b3b;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-base);
+      color: #eceae4;
+      font-family: "Inter", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #121318; }
+    ::-webkit-scrollbar-thumb { background: #343748; border-radius: 999px; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .tap-btn {
+      user-select: none;
+      transition: transform 0.08s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .tap-btn:active { transform: scale(0.96); }
+    .safe-top { padding-top: env(safe-area-inset-top); }
+    .safe-bottom { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#0f1014] text-[#eceae4]">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-30 border-b border-[#2e3140] bg-[#14151c]/95 backdrop-blur safe-top">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 h-14 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-[#e0ae4f] to-[#8a5d17] flex items-center justify-center shrink-0 shadow">
+          <span class="font-extrabold text-xs text-[#101116] tracking-tighter">LCB</span>
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-sm sm:text-base font-bold text-[#f4ead5] truncate leading-tight">リンバス手持ちタップ管理</h1>
+          <p class="text-[11px] text-[#9597a6] truncate leading-tight hidden sm:block">wikiwiki全人格・E.G.O収録 — 未所持からタップで所持へ移動</p>
+        </div>
+      </div>
+
+      <!-- Primary Mode Tabs -->
+      <nav class="flex items-center bg-[#0f1014] p-1 rounded-xl border border-[#2e3140] shrink-0">
+        <button id="tab-identities" class="tap-btn px-2.5 sm:px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold">人格</button>
+        <button id="tab-egos" class="tap-btn px-2.5 sm:px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold">E.G.O</button>
+        <button id="tab-sync" class="tap-btn px-2.5 sm:px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold flex items-center gap-1">
+          <i data-lucide="cloud" class="w-3.5 h-3.5"></i>
+          <span>GAS連携</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-5 py-4 safe-bottom">
+    <!-- Top Summary & Quick Actions -->
+    <div id="top-bar" class="mb-4 flex flex-wrap items-center justify-between gap-2.5">
+      <div id="summary-chips" class="flex flex-wrap items-center gap-1.5 text-xs"></div>
+      <div class="flex items-center gap-1.5 flex-wrap">
+        <button id="btn-copy-gemini" class="tap-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#232635] hover:bg-[#2d3145] border border-[#3a3f57] text-xs font-medium text-[#f2e8cf]">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#d9a441]"></i>
+          <span>相談用コピー</span>
+        </button>
+        <button id="btn-quick-push" class="tap-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#213329] hover:bg-[#294234] border border-[#38604a] text-xs font-medium text-[#a8ebc3]">
+          <i data-lucide="upload-cloud" class="w-3.5 h-3.5"></i>
+          <span>スプシへ同期</span>
+        </button>
+        <button id="btn-open-add" class="tap-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#d9a441] hover:bg-[#e7b553] text-[#101116] text-xs font-bold">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>追加</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Roster View (Identities / EGOs) -->
+    <section id="view-roster">
+      <!-- Ownership Sub-Tabs (所持 / 未所持) -->
+      <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <div class="inline-flex items-center bg-[#171820] p-1 rounded-xl border border-[#2e3140]">
+          <button id="subtab-owned" class="tap-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5">
+            <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+            <span>所持</span>
+            <span id="count-owned" class="px-1.5 py-0.5 rounded-md text-[11px] bg-black/25">0</span>
+          </button>
+          <button id="subtab-unowned" class="tap-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5">
+            <i data-lucide="circle-plus" class="w-3.5 h-3.5"></i>
+            <span>未所持</span>
+            <span id="count-unowned" class="px-1.5 py-0.5 rounded-md text-[11px] bg-black/25">0</span>
+          </button>
+        </div>
+
+        <div id="unowned-helper-bar" class="flex items-center gap-2 flex-wrap">
+          <button id="btn-own-lcb-defaults" class="tap-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1f293d] hover:bg-[#283650] border border-[#3a4f78] text-xs font-medium text-[#b8d4ff]">
+            <i data-lucide="users" class="w-3.5 h-3.5"></i>
+            <span id="label-lcb-defaults">LCB初期人格(12人)を一括で所持へ</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="bg-[#171820] border border-[#2e3140] rounded-2xl p-3 sm:p-4 mb-4 space-y-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="relative flex-1 min-w-[200px]">
+            <i data-lucide="search" class="w-4 h-4 text-[#858796] absolute left-3 top-1/2 -translate-y-1/2"></i>
+            <input id="filter-search" type="text" placeholder="名前・囚人・属性・メモで検索..." class="w-full pl-9 pr-8 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] focus:border-[#d9a441] focus:outline-none text-sm text-[#eceae4] placeholder-[#686a78]" />
+            <button id="btn-clear-search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-[#858796] hover:text-white">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <select id="filter-status" class="px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-xs sm:text-sm text-[#dedce6] focus:border-[#d9a441] focus:outline-none">
+            <option value="">育成状態: すべて</option>
+            <option value="主力">主力</option>
+            <option value="育成済">育成済</option>
+            <option value="育成中">育成中</option>
+            <option value="未育成">未育成</option>
+          </select>
+
+          <select id="filter-keyword" class="px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-xs sm:text-sm text-[#dedce6] focus:border-[#d9a441] focus:outline-none">
+            <option value="">キーワード: すべて</option>
+          </select>
+
+          <select id="filter-attr" class="px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-xs sm:text-sm text-[#dedce6] focus:border-[#d9a441] focus:outline-none">
+            <option value="">属性/ランク: すべて</option>
+          </select>
+
+          <button id="btn-only-unverified" class="tap-btn px-3 py-2 rounded-xl border border-[#2e3140] bg-[#0f1014] text-xs text-[#c7c5be] hover:border-[#d9a441]/60">
+            要確認のみ
+          </button>
+        </div>
+
+        <!-- Sinner Chips -->
+        <div id="sinner-chips" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="cards-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3"></div>
+    </section>
+
+    <!-- GAS Sync & Setup View -->
+    <section id="view-sync" class="hidden space-y-4">
+      <!-- Connection Box -->
+      <div class="bg-[#171820] border border-[#2e3140] rounded-2xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-[#f4ead5]">Google スプレッドシート双方向同期（GAS）</h2>
+            <p class="text-xs sm:text-sm text-[#9c9ead] mt-0.5">「所持」タブに移動した人格・E.G.Oだけをスプレッドシートへ同期します。スプシから読み込むと該当データが自動で「所持」に移動します。</p>
+          </div>
+          <span id="sync-status-badge" class="px-2.5 py-1 rounded-full text-xs font-medium bg-[#252836] text-[#a7a9ba]">未接続</span>
+        </div>
+
+        <div class="space-y-2">
+          <label for="gas-url-input" class="block text-xs font-semibold text-[#c7c5be]">GAS ウェブアプリURL（デプロイ後に発行される `https://script.google.com/macros/s/.../exec`）</label>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input id="gas-url-input" type="url" placeholder="https://script.google.com/macros/s/xxxxxxxxxxxx/exec" class="flex-1 px-3.5 py-2.5 rounded-xl bg-[#0f1014] border border-[#2e3140] focus:border-[#d9a441] focus:outline-none text-sm text-[#eceae4]" />
+            <button id="btn-save-gas-url" class="tap-btn px-4 py-2.5 rounded-xl bg-[#d9a441] hover:bg-[#e7b553] text-[#101116] font-bold text-sm shrink-0">URLを保存</button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-1">
+          <button id="btn-sync-push" class="tap-btn flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#213329] hover:bg-[#2a4335] border border-[#3c6950] text-sm font-semibold text-[#b3f0cb]">
+            <i data-lucide="upload-cloud" class="w-4 h-4"></i>
+            <span>所持リストをスプシへ上書き保存</span>
+          </button>
+          <button id="btn-sync-pull" class="tap-btn flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#1f293d] hover:bg-[#283650] border border-[#3a4f78] text-sm font-semibold text-[#b8d4ff]">
+            <i data-lucide="download-cloud" class="w-4 h-4"></i>
+            <span>スプシから最新データを読み込む</span>
+          </button>
+          <button id="btn-sync-wiki" class="tap-btn flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#342640] hover:bg-[#433052] border border-[#614578] text-sm font-semibold text-[#e2c2ff]">
+            <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+            <span>wikiwikiから新人格・E.G.Oを取得</span>
+          </button>
+        </div>
+
+        <div id="sync-log" class="hidden p-3 rounded-xl bg-[#111218] border border-[#2e3140] text-xs text-[#c7c5be] leading-relaxed"></div>
+      </div>
+
+      <!-- Alternative Manual Export (No GAS needed) -->
+      <div class="bg-[#171820] border border-[#2e3140] rounded-2xl p-4 sm:p-6 space-y-3">
+        <h3 class="text-sm sm:text-base font-bold text-[#f4ead5]">GAS設定前でもすぐ使える出力ツール</h3>
+        <p class="text-xs text-[#9c9ead]">「所持」タブの人格・E.G.Oをスプレッドシート貼付用TSVでコピーしたり、全状態をJSONバックアップできます。</p>
+        <div class="flex flex-wrap gap-2">
+          <button id="btn-copy-tsv-id" class="tap-btn flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#232635] hover:bg-[#2f3347] border border-[#3a3f57] text-xs sm:text-sm text-[#eceae4]">
+            <i data-lucide="table" class="w-4 h-4 text-[#d9a441]"></i>
+            <span>所持人格をスプシ貼付用(TSV)でコピー</span>
+          </button>
+          <button id="btn-copy-tsv-ego" class="tap-btn flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#232635] hover:bg-[#2f3347] border border-[#3a3f57] text-xs sm:text-sm text-[#eceae4]">
+            <i data-lucide="table" class="w-4 h-4 text-[#d9a441]"></i>
+            <span>所持E.G.Oをスプシ貼付用(TSV)でコピー</span>
+          </button>
+          <button id="btn-export-json" class="tap-btn flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#232635] hover:bg-[#2f3347] border border-[#3a3f57] text-xs sm:text-sm text-[#eceae4]">
+            <i data-lucide="download" class="w-4 h-4"></i>
+            <span>JSON保存</span>
+          </button>
+          <button id="btn-import-json" class="tap-btn flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#232635] hover:bg-[#2f3347] border border-[#3a3f57] text-xs sm:text-sm text-[#eceae4]">
+            <i data-lucide="upload" class="w-4 h-4"></i>
+            <span>JSON読込</span>
+          </button>
+          <input id="file-json-input" type="file" accept=".json,application/json" class="hidden" />
+        </div>
+      </div>
+
+      <!-- GAS Setup Guide & Code -->
+      <div class="bg-[#171820] border border-[#2e3140] rounded-2xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold text-[#f4ead5]">GAS（Code.gs）導入コード（コピペ用）</h3>
+            <p class="text-xs text-[#9c9ead] mt-0.5">スプレッドシートの「拡張機能 → Apps Script」に貼り付けてウェブアプリとしてデプロイします。</p>
+          </div>
+          <button id="btn-copy-gas-code" class="tap-btn flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#d9a441] hover:bg-[#e7b553] text-[#101116] font-bold text-xs sm:text-sm">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>GASコードをコピー</span>
+          </button>
+        </div>
+
+        <ol class="text-xs sm:text-sm text-[#d2d0c9] space-y-1.5 list-decimal list-inside bg-[#111218] p-3.5 rounded-xl border border-[#2b2e3d]">
+          <li>Googleスプレッドシート「リンバスカンパニー 手持ち人格・E.G.O管理表」を開く</li>
+          <li>上部メニューの <strong>拡張機能 → Apps Script</strong> を開く</li>
+          <li>下のコードを丸ごと貼り付けて保存（Ctrl+S / Cmd+S）</li>
+          <li>右上の <strong>デプロイ → 新しいデプロイ → 種類「ウェブアプリ」</strong> を選択</li>
+          <li>「次のユーザーとして実行：<strong>自分</strong>」「アクセスできるユーザー：<strong>全員</strong>」にしてデプロイし、出たURLを上の欄に貼る</li>
+          <li>自動更新したい場合：スプレッドシートを再読み込みすると上部に出る <strong>「リンバス管理 → 毎週木曜にwikiwikiから自動取得を設定」</strong> を1回だけ実行（以降、毎週木曜に新実装分が自動取得され、アプリの「wikiwikiから新人格・E.G.Oを取得」または「読み込む」で未所持タブに追加されます）</li>
+        </ol>
+
+        <pre id="gas-code-block" class="p-4 rounded-xl bg-[#0b0c10] border border-[#2a2d3a] text-[11px] sm:text-xs text-[#cfd8ff] overflow-x-auto leading-relaxed font-mono"></pre>
+      </div>
+    </section>
+  </main>
+
+  <!-- Add / Edit Modal -->
+  <div id="edit-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div class="bg-[#191b24] border border-[#35394b] rounded-2xl max-w-lg w-full p-5 shadow-2xl my-auto">
+      <div class="flex items-center justify-between mb-4">
+        <h3 id="modal-title" class="text-base font-bold text-[#f4ead5]">新規追加</h3>
+        <button id="btn-close-modal" class="p-1.5 rounded-lg hover:bg-[#2a2e3e] text-[#9c9ead]">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="item-form" class="space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-[#9c9ead] mb-1">囚人</label>
+            <select id="f-sinner" class="w-full px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]"></select>
+          </div>
+          <div>
+            <label id="f-rank-label" class="block text-xs text-[#9c9ead] mb-1">レアリティ</label>
+            <select id="f-rank" class="w-full px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]"></select>
+          </div>
+        </div>
+
+        <div>
+          <label id="f-name-label" class="block text-xs text-[#9c9ead] mb-1">人格名</label>
+          <input id="f-name" type="text" required placeholder="例：楔事務所代表" class="w-full px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] focus:border-[#d9a441] focus:outline-none text-sm text-[#eceae4]" />
+        </div>
+
+        <div class="grid grid-cols-3 gap-2.5">
+          <div>
+            <label class="block text-xs text-[#9c9ead] mb-1">育成状態</label>
+            <select id="f-status" class="w-full px-2.5 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]">
+              <option value="主力">主力</option>
+              <option value="育成済">育成済</option>
+              <option value="育成中">育成中</option>
+              <option value="未育成">未育成</option>
+            </select>
+          </div>
+          <div>
+            <label id="f-tier-label" class="block text-xs text-[#9c9ead] mb-1">同期段階</label>
+            <select id="f-tier" class="w-full px-2.5 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]">
+              <option value="">未設定</option>
+              <option value="Ⅳ">Ⅳ</option>
+              <option value="Ⅲ">Ⅲ</option>
+              <option value="Ⅱ">Ⅱ</option>
+              <option value="Ⅰ">Ⅰ</option>
+            </select>
+          </div>
+          <div id="f-lv-wrap">
+            <label class="block text-xs text-[#9c9ead] mb-1">Lv</label>
+            <input id="f-lv" type="number" min="1" max="99" value="65" class="w-full px-2.5 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]" />
+          </div>
+          <div id="f-affinity-wrap" class="hidden">
+            <label class="block text-xs text-[#9c9ead] mb-1">罪悪属性</label>
+            <select id="f-affinity" class="w-full px-2.5 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]"></select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-[#9c9ead] mb-1">主軸キーワード</label>
+            <select id="f-kw1" class="w-full px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]"></select>
+          </div>
+          <div id="f-kw2-wrap">
+            <label class="block text-xs text-[#9c9ead] mb-1">副キーワード</label>
+            <input id="f-kw2" type="text" placeholder="例：振動" class="w-full px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]" />
+          </div>
+          <div id="f-role-wrap" class="hidden">
+            <label class="block text-xs text-[#9c9ead] mb-1">主な用途</label>
+            <input id="f-use" type="text" placeholder="例：回復・精神回復" class="w-full px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]" />
+          </div>
+        </div>
+
+        <div id="f-id-extra" class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-[#9c9ead] mb-1">物理属性</label>
+            <input id="f-phys" type="text" placeholder="例：貫通 / 斬撃 / 打撃" class="w-full px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]" />
+          </div>
+          <div>
+            <label class="block text-xs text-[#9c9ead] mb-1">役割</label>
+            <input id="f-role" type="text" placeholder="例：主力アタッカー" class="w-full px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs text-[#9c9ead] mb-1">メモ / 備考</label>
+          <input id="f-memo" type="text" placeholder="連携先や資源メモなど" class="w-full px-3 py-2 rounded-xl bg-[#0f1014] border border-[#2e3140] text-sm text-[#eceae4]" />
+        </div>
+
+        <div class="pt-3 flex items-center justify-between gap-2 border-t border-[#2b2e3d]">
+          <button type="button" id="btn-delete-item" class="hidden tap-btn px-3 py-2 rounded-xl bg-[#381d22] hover:bg-[#4c242b] text-xs font-semibold text-[#f59d9d]">削除</button>
+          <div class="flex items-center gap-2 ml-auto">
+            <button type="button" id="btn-cancel-modal" class="tap-btn px-4 py-2 rounded-xl border border-[#35394b] bg-[#232635] text-xs sm:text-sm text-[#dedce6]">キャンセル</button>
+            <button type="submit" class="tap-btn px-4 py-2 rounded-xl bg-[#d9a441] hover:bg-[#e7b553] text-[#101116] font-bold text-xs sm:text-sm">保存</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast with optional Undo -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-[#222533] border border-[#d9a441]/60 text-[#f4ead5] text-xs sm:text-sm shadow-2xl flex items-center gap-2.5">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#d9a441] shrink-0"></i>
+    <span id="toast-msg"></span>
+    <button id="btn-toast-undo" class="hidden tap-btn px-2 py-0.5 rounded-md bg-[#d9a441] text-[#101116] text-xs font-bold">元に戻す</button>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'lcb_tap_roster_v2';
+    const GAS_URL_KEY = 'lcb_gas_webapp_url_v1';
+
+    const SINNERS = [
+      'イサン', 'ファウスト', 'ドンキホーテ', '良秀', 'ムルソー', 'ホンル',
+      'ヒースクリフ', 'イシュメール', 'ロージャ', 'シンクレア', 'ウーティス', 'グレゴール'
+    ];
+
+    const KEYWORDS = [
+      { name: '火傷', color: '#dc5628' },
+      { name: '出血', color: '#c43737' },
+      { name: '振動', color: '#c29627' },
+      { name: '破裂', color: '#459656' },
+      { name: '沈潜', color: '#3772bf' },
+      { name: '呼吸', color: '#3f959c' },
+      { name: '充電', color: '#8356c4' },
+      { name: '汎用', color: '#5c6278' },
+      { name: 'その他', color: '#4e5263' }
+    ];
+
+    const AFFINITIES = ['憤怒', '色欲', '怠惰', '暴食', '憂鬱', '傲慢', '嫉妬', ''];
+    const AFFINITY_COLORS = {
+      '憤怒': '#b83227',
+      '色欲': '#c95c24',
+      '怠惰': '#b89427',
+      '暴食': '#589436',
+      '憂鬱': '#2c779e',
+      '傲慢': '#2c4c9e',
+      '嫉妬': '#773ca6'
+    };
+    const RISK_MAP = { Z: 'ZAYIN', T: 'TETH', H: 'HE', W: 'WAW', A: 'ALEPH' };
+    const RISK_STYLES = {
+      ZAYIN: 'bg-[#1f3b2b] text-[#7be3a7] border-[#2e6346]',
+      TETH: 'bg-[#1d3247] text-[#8bc9ff] border-[#2f567d]',
+      HE: 'bg-[#40371c] text-[#f5d576] border-[#6e5e2e]',
+      WAW: 'bg-[#362047] text-[#dba6ff] border-[#5d367a]',
+      ALEPH: 'bg-[#471c22] text-[#ff99a4] border-[#7a2e38]'
+    };
+
+    const STATUS_LIST = ['主力', '育成済', '育成中', '未育成'];
+    const TIER_LIST = ['Ⅰ', 'Ⅱ', 'Ⅲ', 'Ⅳ'];
+    const QUICK_LEVELS = [1, 50, 55, 60, 65];
+
+    const STATUS_STYLES = {
+      '主力': 'bg-[#d9a441]/20 text-[#f6d482] border-[#d9a441]/60',
+      '育成済': 'bg-[#3c8c5e]/20 text-[#8fe3b2] border-[#3c8c5e]/50',
+      '育成中': 'bg-[#3b72bf]/20 text-[#97c4ff] border-[#3b72bf]/50',
+      '未育成': 'bg-[#2a2d3a] text-[#9b9dad] border-[#3b3f52]'
+    };
+
+    const GAS_CODE = `// Googleスプレッドシート「リンバスカンパニー 手持ち人格・E.G.O管理表」用同期API + wikiwiki自動取得
+const WIKI_ID_URL = 'https://wikiwiki.jp/lcbwiki/%E4%BA%BA%E6%A0%BC%E3%83%BBEGO%E4%B8%80%E8%A6%A7/%E5%AF%BE%E5%BF%9C%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89/%E9%8F%A1%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E5%9F%BA%E6%BA%96';
+const WIKI_EGO_URL = 'https://wikiwiki.jp/lcbwiki/E.G.O';
+const SINNER_SET = {
+  'イサン': 1, 'ファウスト': 1, 'ドンキホーテ': 1, '良秀': 1, 'ムルソー': 1, 'ホンル': 1,
+  'ヒースクリフ': 1, 'イシュメール': 1, 'ロージャ': 1, 'シンクレア': 1, 'ウーティス': 1, 'グレゴール': 1
+};
+const RISK_FULL = { Z: 'ZAYIN', T: 'TETH', H: 'HE', W: 'WAW', A: 'ALEPH', ZAYIN: 'ZAYIN', TETH: 'TETH', HE: 'HE', WAW: 'WAW', ALEPH: 'ALEPH' };
+
+function onOpen() {
+  SpreadsheetApp.getUi()
+    .createMenu('リンバス管理')
+    .addItem('wikiwikiから新人格・E.G.Oを今すぐ取得', 'syncCatalogFromWiki')
+    .addItem('毎週木曜にwikiwikiから自動取得を設定', 'setupWeeklyWikiTrigger')
+    .addToUi();
+}
+
+function setupWeeklyWikiTrigger() {
+  ScriptApp.getProjectTriggers().forEach(t => {
+    if (t.getHandlerFunction() === 'syncCatalogFromWiki') ScriptApp.deleteTrigger(t);
+  });
+  ScriptApp.newTrigger('syncCatalogFromWiki')
+    .timeBased()
+    .onWeekDay(ScriptApp.WeekDay.THURSDAY)
+    .atHour(18)
+    .create();
+  SpreadsheetApp.getUi().alert('毎週木曜18時頃にwikiwikiから自動取得するトリガーを設定しました。');
+}
+
+const MD_KW_COLS = ['火傷', '出血', '振動', '破裂', '沈潜', '呼吸', '充電'];
+
+function syncCatalogFromWiki() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const egoHtml = UrlFetchApp.fetch(WIKI_EGO_URL, { muteHttpExceptions: true }).getContentText('UTF-8');
+  const idHtml = UrlFetchApp.fetch(WIKI_ID_URL, { muteHttpExceptions: true }).getContentText('UTF-8');
+
+  const mdKwMap = parseWikiMdKeywords_(idHtml);
+  const catalogEgos = parseWikiEgos_(egoHtml).map(e => {
+    const kws = mdKwMap['ego|' + e.code + '|' + e.sinner + '|' + e.name] || mdKwMap['any|' + e.code + '|' + e.sinner + '|' + e.name] || [];
+    return Object.assign({}, e, { keywords: kws, kw1: kws[0] || '汎用', kw2: kws.slice(1).join('/') });
+  });
+  const egoKeySet = {};
+  catalogEgos.forEach(e => { egoKeySet[e.code + '|' + e.sinner + '|' + e.name] = true; });
+  const catalogIdentities = parseWikiIdentities_(idHtml, egoKeySet);
+
+  const idMaster = getOrCreateSheet_(ss, 'マスター人格', ['コード', '囚人', '人格名', '物理属性', '鏡キーワード']);
+  writeRows_(idMaster, catalogIdentities.map(x => [x.code, x.sinner, x.name, x.phys, (x.keywords || []).join('/')]), 5);
+
+  const egoMaster = getOrCreateSheet_(ss, 'マスターE.G.O', ['コード', '囚人', 'E.G.O名', '危険度', '罪悪', '物理属性', '鏡キーワード']);
+  writeRows_(egoMaster, catalogEgos.map(x => [x.code, x.sinner, x.name, x.risk, x.affinity, x.phys, (x.keywords || []).join('/')]), 7);
+
+  return { catalogIdentities, catalogEgos };
+}
+
+function doGet(e) {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const action = (e && e.parameter && e.parameter.action) ? String(e.parameter.action) : '';
+  let catalogIdentities = [];
+  let catalogEgos = [];
+
+  if (action === 'wiki') {
+    try {
+      const res = syncCatalogFromWiki();
+      return jsonResponse_({
+        ok: true,
+        catalogIdentities: res.catalogIdentities,
+        catalogEgos: res.catalogEgos,
+        updatedAt: new Date().toISOString()
+      });
+    } catch (err) {
+      return jsonResponse_({ ok: false, error: 'wiki取得エラー: ' + String(err) });
+    }
+  }
+
+  const idSheet = ss.getSheetByName('手持ち人格');
+  const egoSheet = ss.getSheetByName('手持ちE.G.O');
+  const idMaster = ss.getSheetByName('マスター人格');
+  const egoMaster = ss.getSheetByName('マスターE.G.O');
+
+  const identities = readRows_(idSheet, 12).map((r, i) => ({
+    id: 'id-' + i,
+    sinner: r[0] || '', name: r[1] || '', rarity: r[2] || '000',
+    status: r[3] || '未育成', tier: r[4] || '', lv: Number(r[5]) || 1,
+    kw1: r[6] || '汎用', kw2: r[7] || '', phys: r[8] || '',
+    sinRes: r[9] || '', role: r[10] || '', memo: r[11] || ''
+  })).filter(x => x.name);
+
+  const egos = readRows_(egoSheet, 10).map((r, i) => ({
+    id: 'ego-' + i,
+    sinner: r[0] || '', name: r[1] || '', risk: r[2] || 'TETH',
+    status: r[3] || '育成済', tier: r[4] || '', kw1: r[5] || '',
+    affinity: r[6] || '', use: r[7] || '', resMemo: r[8] || '', memo: r[9] || ''
+  })).filter(x => x.name);
+
+  if (idMaster) {
+    const idCols = Math.min(5, Math.max(4, idMaster.getLastColumn()));
+    catalogIdentities = readRows_(idMaster, idCols).map(r => {
+      const kws = String(r[4] || '').split('/').filter(Boolean);
+      return {
+        code: String(r[0] || '').padStart(4, '0'), sinner: String(r[1] || ''), name: String(r[2] || ''),
+        phys: String(r[3] || ''), keywords: kws, kw1: kws[0] || '汎用', kw2: kws.slice(1).join('/')
+      };
+    }).filter(x => x.sinner && x.name);
+  }
+  if (egoMaster) {
+    const egoCols = Math.min(7, Math.max(6, egoMaster.getLastColumn()));
+    catalogEgos = readRows_(egoMaster, egoCols).map(r => {
+      const kws = String(r[6] || '').split('/').filter(Boolean);
+      return {
+        code: String(r[0] || '').padStart(4, '0'), sinner: String(r[1] || ''), name: String(r[2] || ''),
+        risk: String(r[3] || 'TETH'), affinity: String(r[4] || ''), phys: String(r[5] || ''),
+        keywords: kws, kw1: kws[0] || '汎用', kw2: kws.slice(1).join('/')
+      };
+    }).filter(x => x.sinner && x.name);
+  }
+
+  return jsonResponse_({ ok: true, identities, egos, catalogIdentities, catalogEgos, updatedAt: new Date().toISOString() });
+}
+
+function doPost(e) {
+  try {
+    const payload = JSON.parse(e.postData.contents);
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+
+    if (Array.isArray(payload.identities)) {
+      const idSheet = ss.getSheetByName('手持ち人格');
+      const rows = payload.identities.map(x => [
+        x.sinner || '', x.name || '', x.rarity || '000', x.status || '未育成',
+        x.tier || '', Number(x.lv) || 1, x.kw1 || '', x.kw2 || '',
+        x.phys || '', x.sinRes || '', x.role || '', x.memo || ''
+      ]);
+      writeRows_(idSheet, rows, 12);
+    }
+
+    if (Array.isArray(payload.egos)) {
+      const egoSheet = ss.getSheetByName('手持ちE.G.O');
+      const rows = payload.egos.map(x => [
+        x.sinner || '', x.name || '', x.risk || 'TETH', x.status || '育成済',
+        x.tier || '', x.kw1 || '', x.affinity || '', x.use || '',
+        x.resMemo || '', x.memo || ''
+      ]);
+      writeRows_(egoSheet, rows, 10);
+    }
+
+    return jsonResponse_({ ok: true, savedIdentities: (payload.identities || []).length, savedEgos: (payload.egos || []).length });
+  } catch (err) {
+    return jsonResponse_({ ok: false, error: String(err) });
+  }
+}
+
+function parseWikiEgos_(html) {
+  const out = [];
+  const seen = {};
+  const trRe = /<tr[^>]*>([\s\S]*?)<\/tr>/gi;
+  let m;
+  while ((m = trRe.exec(html)) !== null) {
+    const cells = extractCells_(m[1]);
+    if (cells.length < 5) continue;
+    const code = cells[0];
+    const sinner = cells[1];
+    const name = cells[2];
+    const risk = RISK_FULL[cells[3].toUpperCase()];
+    if (!/^\d{4}$/.test(code) || !SINNER_SET[sinner] || !name || !risk) continue;
+    const key = code + '|' + sinner + '|' + name;
+    if (seen[key]) continue;
+    seen[key] = true;
+    out.push({ code, sinner, name, risk, affinity: cells[4] || '', phys: cells[5] || '' });
+  }
+  return out;
+}
+
+function extractRowKeywords_(cells, startIdx) {
+  const kws = [];
+  for (let i = 0; i < MD_KW_COLS.length; i++) {
+    const val = String(cells[startIdx + i] || '');
+    if (/[○◯特]/.test(val)) kws.push(MD_KW_COLS[i]);
+  }
+  return kws;
+}
+
+function parseWikiMdKeywords_(html) {
+  const map = {};
+  const trRe = /<tr[^>]*>([\s\S]*?)<\/tr>/gi;
+  let m;
+  while ((m = trRe.exec(html)) !== null) {
+    const cells = extractCells_(m[1]);
+    if (cells.length < 11) continue;
+    const code = cells[0];
+    const sinner = cells[1];
+    const name = cells[2];
+    if (!/^\d{4}$/.test(code) || !SINNER_SET[sinner] || !name) continue;
+    const isEgoRow = Boolean(RISK_FULL[String(cells[3] || '').toUpperCase()]);
+    const startIdx = isEgoRow ? 5 : 4;
+    const kws = extractRowKeywords_(cells, startIdx);
+    map[(isEgoRow ? 'ego|' : 'id|') + code + '|' + sinner + '|' + name] = kws;
+    map['any|' + code + '|' + sinner + '|' + name] = kws;
+  }
+  return map;
+}
+
+function parseWikiIdentities_(html, egoKeySet) {
+  const out = [];
+  const seen = {};
+  const trRe = /<tr[^>]*>([\s\S]*?)<\/tr>/gi;
+  let m;
+  while ((m = trRe.exec(html)) !== null) {
+    const cells = extractCells_(m[1]);
+    if (cells.length < 4) continue;
+    const code = cells[0];
+    const sinner = cells[1];
+    const name = cells[2];
+    const phys = cells[3];
+    if (!/^\d{4}$/.test(code) || !SINNER_SET[sinner] || !name) continue;
+    if (!/^[斬貫打()・\/\s]+$/.test(phys)) continue;
+    const key = code + '|' + sinner + '|' + name;
+    if (egoKeySet[key] || seen[key]) continue;
+    seen[key] = true;
+    const keywords = cells.length >= 11 ? extractRowKeywords_(cells, 4) : [];
+    out.push({ code, sinner, name, phys, keywords, kw1: keywords[0] || '汎用', kw2: keywords.slice(1).join('/') });
+  }
+  return out;
+}
+
+function extractCells_(trHtml) {
+  const cells = [];
+  const tdRe = /<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi;
+  let m;
+  while ((m = tdRe.exec(trHtml)) !== null) {
+    const clean = m[1]
+      .replace(/<br\s*\/?>/gi, ' ')
+      .replace(/<[^>]+>/g, '')
+      .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ')
+      .replace(/\s+/g, ' ').trim();
+    cells.push(clean);
+  }
+  return cells;
+}
+
+function getOrCreateSheet_(ss, name, headers) {
+  let sh = ss.getSheetByName(name);
+  if (!sh) {
+    sh = ss.insertSheet(name);
+    sh.getRange(1, 1, 1, headers.length).setValues([headers]);
+  }
+  return sh;
+}
+
+function readRows_(sheet, numCols) {
+  if (!sheet) return [];
+  const lastRow = sheet.getLastRow();
+  if (lastRow < 2) return [];
+  return sheet.getRange(2, 1, lastRow - 1, numCols).getValues();
+}
+
+function writeRows_(sheet, rows, numCols) {
+  if (!sheet) return;
+  const lastRow = sheet.getLastRow();
+  if (lastRow >= 2) {
+    sheet.getRange(2, 1, lastRow - 1, numCols).clearContent();
+  }
+  if (rows.length > 0) {
+    sheet.getRange(2, 1, rows.length, numCols).setValues(rows);
+  }
+}
+
+function jsonResponse_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj))
+    .setMimeType(ContentService.MimeType.JSON);
+}`;
+
+    // wikiwiki.jp/lcbwiki/ マスターデータ（全205人格）: #|囚人|人格名|物理属性
+    const RAW_IDENTITIES = [
+      // 最新実装（2026/09〜2026/12）
+      '0817|イシュメール|オートクチュール:: ル・ノワール B2F染色室|打',
+      '1018|シンクレア|酔手夜客|斬',
+      '0516|ムルソー|黒獣-巳 筆頭|斬',
+      '1217|グレゴール|オートクチュール:: ル・ルージュ B2F糸玉の巣|貫',
+      '0117|イサン|オートクチュール:: ル・ノワール B3F乾燥場|打',
+      '1116|ウーティス|楔事務所代表|貫',
+      '1017|シンクレア|楔事務所フィクサー|貫',
+      '0316|ドンキホーテ|楔事務所フィクサー|貫',
+      '0717|ヒースクリフ|オートクチュール:: ル・ルージュ 裁縫の王|貫',
+      '0617|ホンル|オートクチュール:: ル・ノワール 3F放送室|打',
+      '1016|シンクレア|オートクチュール:: ル・ルージュ 赤き神|貫',
+      '0315|ドンキホーテ|オートクチュール:: ル・ノワール ブランドマネージャー|打',
+      '0917|ロージャ|オートクチュール:: お直し室|斬',
+      '0816|イシュメール|オートクチュール:: ル・ルージュ ブティーク|貫',
+      '0416|良秀|オートクチュール:: ル・ノワール シューズフロア|打',
+      // イサン
+      '0101|イサン|LCB囚人|斬貫',
+      '0102|イサン|南部セブン協会6課|貫打',
+      '0103|イサン|剣契殺手|斬',
+      '0104|イサン|開花E.G.O::壇香梅|貫打',
+      '0105|イサン|奥歯事務所フィクサー|貫打',
+      '0106|イサン|W社3級整理要員|斬貫',
+      '0107|イサン|ピークォド号1等航海士|貫',
+      '0108|イサン|南部ディエーチ協会4課|貫打',
+      '0109|イサン|薬指点描派スチューデント|貫',
+      '0110|イサン|ロボトミーE.G.O:: 厳粛な哀悼|貫',
+      '0111|イサン|LCE E.G.O:: 提灯|打貫',
+      '0112|イサン|南部リウ協会3課|斬',
+      '0113|イサン|N社E.G.O::凶弾|打貫',
+      '0114|イサン|黒獣-午 筆頭|斬',
+      '0115|イサン|蜘蛛の巣人差し指の親方|打貫斬',
+      '0116|イサン|LCE E.G.O:: 次元裂き|斬',
+      // ファウスト
+      '0201|ファウスト|LCB囚人|打貫',
+      '0202|ファウスト|W社2級整理要員|打',
+      '0203|ファウスト|生き残ったロボトミー職員|斬貫',
+      '0204|ファウスト|握る者|貫打',
+      '0205|ファウスト|南部ツヴァイ協会4課|斬貫',
+      '0206|ファウスト|南部セブン協会4課|斬',
+      '0207|ファウスト|ロボトミーE.G.O::後悔|打',
+      '0208|ファウスト|剣契殺手|斬貫',
+      '0209|ファウスト|ワザリング・ハイツ バトラー|斬打',
+      '0210|ファウスト|マルチクラック事務所 代表|打斬',
+      '0211|ファウスト|LCE E.G.O:: 紅炎殺|打',
+      '0212|ファウスト|黒獣-卯 筆頭|斬',
+      '0213|ファウスト|東部シ協会3課|斬',
+      '0214|ファウスト|人差し指遂行者：【紙片】|斬',
+      '0215|ファウスト|蜘蛛の巣薬指の子方|斬',
+      '0216|ファウスト|夜明事務所フィクサー|斬',
+      // ドンキホーテ
+      '0301|ドンキホーテ|LCB囚人|貫',
+      '0302|ドンキホーテ|W社3級整理要員|斬貫',
+      '0303|ドンキホーテ|南部シ協会5課部長|斬',
+      '0304|ドンキホーテ|N社中鎚|貫打',
+      '0305|ドンキホーテ|南部センク協会5課部長|貫',
+      '0306|ドンキホーテ|中指末妹|打',
+      '0307|ドンキホーテ|ロボトミーE.G.O::提灯|斬貫',
+      '0308|ドンキホーテ|剣契殺手|斬貫',
+      '0309|ドンキホーテ|T社3級徴収職職員|打斬',
+      '0310|ドンキホーテ|ラ・マンチャランド室長|貫',
+      '0311|ドンキホーテ|東部センク協会3課|貫',
+      '0312|ドンキホーテ|ロボトミーE.G.O:: 愛と憎悪の名の下に|打',
+      '0313|ドンキホーテ|黒獣-未|打',
+      '0314|ドンキホーテ|人差し指代行者- 開花E.G.O::代行|打(斬)',
+      // 良秀
+      '0401|良秀|LCB囚人|斬',
+      '0402|良秀|南部セブン協会6課|斬打',
+      '0403|良秀|黒雲会若衆|貫',
+      '0404|良秀|りょ・ミ・パ厨房長|斬貫',
+      '0405|良秀|W社3級整理要員|斬',
+      '0406|良秀|LCCB係長|打貫',
+      '0407|良秀|南部リウ協会4課|斬貫',
+      '0408|良秀|エドガー家 チーフバトラー|斬',
+      '0409|良秀|20区ユロージヴィ|貫打',
+      '0410|良秀|ロボトミーE.G.O:: 赤眼・懺悔|打',
+      '0411|良秀|黒獣-卯|斬',
+      '0412|良秀|N社E.G.O::軽蔑、畏敬|貫',
+      '0413|良秀|鴻園の放浪武者|貫',
+      '0414|良秀|ロボトミーE.G.O:: 残香・寂しさ|貫',
+      '0415|良秀|蜘蛛の巣の刀|斬',
+      // ムルソー
+      '0501|ムルソー|LCB囚人|打',
+      '0502|ムルソー|南部リウ協会6課|打貫',
+      '0503|ムルソー|W社2級整理要員|斬',
+      '0504|ムルソー|N社大鎚|貫打',
+      '0505|ムルソー|バラのスパナ工房フィクサー|打',
+      '0506|ムルソー|R社第4群サイチーム|斬打',
+      '0507|ムルソー|中指末弟|打',
+      '0508|ムルソー|剣契頭目|斬',
+      '0509|ムルソー|デッドラビッツ ボス|打貫',
+      '0510|ムルソー|南部ディエーチ協会4課部長|打貫',
+      '0511|ムルソー|西部センク協会3課|貫',
+      '0512|ムルソー|東部親指カポIIII|斬打',
+      '0513|ムルソー|ラ・マンチャランドの王子|斬',
+      '0514|ムルソー|ロボトミーE.G.O:: ホーネット【変調】|貫',
+      '0515|ムルソー|薬指野獣派スチューデント|打',
+      // ホンル
+      '0601|ホンル|LCB囚人|打斬',
+      '0602|ホンル|黒雲会若衆|斬',
+      '0603|ホンル|ぽんぽん派ボス|斬貫',
+      '0604|ホンル|南部リウ協会5課|打',
+      '0605|ホンル|K社3級摘出職職員|斬打',
+      '0606|ホンル|W社2級整理要員|斬貫',
+      '0607|ホンル|鈎事務所フィクサー|貫',
+      '0608|ホンル|南部ディエーチ協会4課|斬打',
+      '0609|ホンル|20区ユロージヴィ|貫打',
+      '0610|ホンル|牙狩事務所フィクサー|打',
+      '0611|ホンル|終止符事務所代表|斬貫',
+      '0612|ホンル|R社第4群トナカイチーム|打',
+      '0613|ホンル|鴻園の君主|斬',
+      '0614|ホンル|蜘蛛の巣薬指の親方|斬',
+      '0615|ホンル|S社チュノックン|斬',
+      '0616|ホンル|東部センク協会3課|貫',
+      // ヒースクリフ
+      '0701|ヒースクリフ|LCB囚人|打',
+      '0702|ヒースクリフ|南部シ協会5課|斬貫',
+      '0703|ヒースクリフ|R社第4群ウサギチーム|貫',
+      '0704|ヒースクリフ|N社小鎚|貫打',
+      '0705|ヒースクリフ|ロボトミーE.G.O::狐雨|貫打',
+      '0706|ヒースクリフ|南部セブン協会4課|斬貫',
+      '0707|ヒースクリフ|ピークォド号銛使い|貫',
+      '0708|ヒースクリフ|南部ウーフィ協会3課|斬貫',
+      '0709|ヒースクリフ|マルチクラック事務所フィクサー|打斬',
+      '0710|ヒースクリフ|ワイルドハント|斬打',
+      '0711|ヒースクリフ|終止符事務所フィクサー|貫',
+      '0712|ヒースクリフ|黒雲会若衆|斬',
+      '0713|ヒースクリフ|W社4級整理要員-CCA|打',
+      '0714|ヒースクリフ|黒獣-酉 筆頭|斬',
+      '0715|ヒースクリフ|中指末兄|打',
+      '0716|ヒースクリフ|蜘蛛の巣親指の子方|斬',
+      // イシュメール
+      '0801|イシュメール|LCB囚人|打',
+      '0802|イシュメール|R社第4群トナカイチーム|打',
+      '0803|イシュメール|南部シ協会5課|斬貫',
+      '0804|イシュメール|LCCB係長|打',
+      '0805|イシュメール|ロボトミーE.G.O::たぷつき|打',
+      '0806|イシュメール|南部リウ協会4課|打',
+      '0807|イシュメール|奥歯ボートセンターフィクサー|貫',
+      '0808|イシュメール|ピークォド号船長|貫',
+      '0809|イシュメール|エドガー家 バトラー|斬打',
+      '0810|イシュメール|西部ツヴァイ協会3課|打',
+      '0811|イシュメール|黒雲会副組長|斬',
+      '0812|イシュメール|家主候補|打斬',
+      '0813|イシュメール|定事務所代表|斬',
+      '0814|イシュメール|蜘蛛の巣中指の子方|打',
+      '0815|イシュメール|LCD現場推理チーム|斬',
+      // ロージャ
+      '0901|ロージャ|LCB囚人|斬',
+      '0902|ロージャ|黒雲会若衆|斬',
+      '0903|ロージャ|LCCB係長|打',
+      '0904|ロージャ|N社中鎚|打貫',
+      '0905|ロージャ|バラのスパナ工房代表|打貫',
+      '0906|ロージャ|南部ツヴァイ協会5課|打',
+      '0907|ロージャ|南部ディエーチ協会4課|打',
+      '0908|ロージャ|南部リウ協会4課部長|貫打',
+      '0909|ロージャ|T社2級徴収職職員|打',
+      '0910|ロージャ|北部ヂェーヴィチ協会3課|斬',
+      '0911|ロージャ|ラ・マンチャランドの姫|貫',
+      '0912|ロージャ|黒獣-巳|斬貫',
+      '0913|ロージャ|ロボトミーE.G.O:: 涙で研ぎ澄まされた剣|貫',
+      '0914|ロージャ|R社第4群トナカイチーム|打',
+      '0915|ロージャ|薬指野獣派ドーセント|打',
+      '0916|ロージャ|蜘蛛の巣親指の親方|斬',
+      // シンクレア
+      '1001|シンクレア|LCB囚人|斬',
+      '1002|シンクレア|剣契殺手|斬貫',
+      '1003|シンクレア|南部ツヴァイ協会6課|打',
+      '1004|シンクレア|マリアッチボス|打',
+      '1005|シンクレア|握らんとする者|打',
+      '1006|シンクレア|ロボトミーE.G.O::紅籍|打貫',
+      '1007|シンクレア|奥歯ボートセンターフィクサー|貫打',
+      '1008|シンクレア|南部センク協会4課部長|貫',
+      '1009|シンクレア|夜明事務所フィクサー|斬貫',
+      '1010|シンクレア|西部ツヴァイ協会3課|斬打',
+      '1011|シンクレア|北部ヂェーヴィチ協会3課|打',
+      '1012|シンクレア|中指末弟|打',
+      '1013|シンクレア|東部親指ソルダートII|貫斬',
+      '1014|シンクレア|黒獣-酉|斬',
+      '1015|シンクレア|蜘蛛の巣小指の子方|斬',
+      // ウーティス
+      '1101|ウーティス|LCB囚人|貫斬',
+      '1102|ウーティス|剣契殺手|斬貫',
+      '1103|ウーティス|G社部長|打貫',
+      '1104|ウーティス|南部セブン協会6課部長|斬打',
+      '1105|ウーティス|奥歯事務所フィクサー|斬打',
+      '1106|ウーティス|南部センク協会4課|貫',
+      '1107|ウーティス|ロボトミーE.G.O::魔弾|打貫',
+      '1108|ウーティス|ワザリング・ハイツチーフバトラー|打',
+      '1109|ウーティス|薬指点描派スチューデント|貫',
+      '1110|ウーティス|W社3級整理要員チーフ|打斬',
+      '1111|ウーティス|ラ・マンチャランド 理髪師|斬',
+      '1112|ウーティス|黒獣-卯|斬',
+      '1113|ウーティス|T社3級強制徴収職職員|打',
+      '1114|ウーティス|LCAウアジェト先鋒三隊隊長|斬貫',
+      '1115|ウーティス|蜘蛛の巣中指の親方|打',
+      // グレゴール
+      '1201|グレゴール|LCB囚人|貫斬',
+      '1202|グレゴール|南部リウ協会6課|打',
+      '1203|グレゴール|G社課長代理|斬貫',
+      '1204|グレゴール|りょ・ミ・パ助手|斬打',
+      '1205|グレゴール|バラのスパナ工房フィクサー|斬貫',
+      '1206|グレゴール|南部ツヴァイ協会4課|斬',
+      '1207|グレゴール|双鉤海賊団副船長|貫',
+      '1208|グレゴール|黒雲会副組長|斬打',
+      '1209|グレゴール|エドガー家 継承者|斬',
+      '1210|グレゴール|ラ・マンチャランド 神父|打',
+      '1211|グレゴール|炎拳事務所生存者|打',
+      '1212|グレゴール|黒獣-巳|斬貫',
+      '1213|グレゴール|夜の錐カピターノ|貫',
+      '1214|グレゴール|ロボトミーE.G.O::ランプ|貫',
+      '1215|グレゴール|LCE E.G.O::AEDD|斬',
+      '1216|グレゴール|夜明事務所代表|斬'
+    ];
+
+    // wikiwiki.jp/lcbwiki/E.G.O マスターデータ（全121種）: #|囚人|E.G.O名|ランク|罪悪|物理
+    const RAW_EGOS = [
+      // 最新実装（2026/09〜2026/12）
+      '0311|ドンキホーテ|特別編成：クリスマスの労働|H|傲慢|打',
+      '0811|イシュメール|汚血泣涙|W|暴食|貫',
+      '0611|ホンル|涙で研ぎ澄まされた剣|H|傲慢|貫',
+      '0510|ムルソー|穴|W|傲慢|貫',
+      '0211|ファウスト|穴|W|傲慢|貫',
+      '0910|ロージャ|鏡触覚|T|怠惰|打',
+      '0610|ホンル|拒絶宣布|Z|嫉妬|打',
+      // イサン
+      '0101|イサン|烏瞰刀|Z|怠惰|貫',
+      '0102|イサン|4本目のマッチの火|T|憤怒|斬',
+      '0103|イサン|願いの石|T|怠惰|貫打',
+      '0104|イサン|次元裂き|H|傲慢|貫',
+      '0105|イサン|狐雨|W|怠惰|貫',
+      '0106|イサン|過ぎし日|Z|憂鬱|貫打',
+      '0107|イサン|凶弾|H|傲慢|貫',
+      '0108|イサン|三千大世界|W|憤怒|貫',
+      '0109|イサン|厳粛な哀悼|H|憂鬱|貫',
+      // ファウスト
+      '0201|ファウスト|表象放出機|Z|傲慢|打',
+      '0202|ファウスト|水袋|H|憂鬱|打',
+      '0203|ファウスト|呪いの釘|T|嫉妬|貫',
+      '0204|ファウスト|電信柱|H|嫉妬|貫',
+      '0205|ファウスト|9章2節|T|色欲|斬',
+      '0206|ファウスト|永続|W|怠惰|打',
+      '0207|ファウスト|投げ縄|T|暴食|斬',
+      '0208|ファウスト|胸痛|H|傲慢|貫',
+      '0209|ファウスト|指令：メルトダウン|H|暴食|貫斬',
+      '0210|ファウスト|紅炎殺|H|憤怒|打',
+      // ドンキホーテ
+      '0301|ドンキホーテ|ラ・サングレ・デ・サンチョ|Z|色欲|貫',
+      '0302|ドンキホーテ|水袋|H|憂鬱|打',
+      '0303|ドンキホーテ|電信柱|H|嫉妬|貫',
+      '0304|ドンキホーテ|一生シチュー|T|色欲|打',
+      '0305|ドンキホーテ|願いの石|T|怠惰|打',
+      '0306|ドンキホーテ|電気哀鳴|T|嫉妬|貫',
+      '0307|ドンキホーテ|渇望-ミルカラ|W|色欲|貫',
+      '0308|ドンキホーテ|紅籍|H|暴食|斬',
+      '0309|ドンキホーテ|愛と憎悪の名の下に|W|嫉妬|打',
+      '0310|ドンキホーテ|私はチョキを出すね、そっちは？|Z|嫉妬|斬',
+      // 良秀
+      '0401|良秀|森羅炎象|Z|色欲|斬',
+      '0402|良秀|4本目のマッチの火|H|憤怒|斬',
+      '0403|良秀|赤眼|T|色欲|斬',
+      '0404|良秀|赤眼(開)|H|嫉妬|斬',
+      '0405|良秀|ソーダ|Z|憂鬱|貫',
+      '0406|良秀|盲目|T|傲慢|斬',
+      '0407|良秀|軽蔑、畏敬|W|色欲|斬',
+      '0408|良秀|胸痛|H|傲慢|斬',
+      '0409|良秀|三千大世界|W|憤怒|斬',
+      // ムルソー
+      '0501|ムルソー|他人の鎖|Z|傲慢|打',
+      '0502|ムルソー|ネジの外れた一撃|T|嫉妬|打',
+      '0503|ムルソー|執行|H|怠惰|打',
+      '0504|ムルソー|カポーテ|H|憤怒|打',
+      '0505|ムルソー|後悔|T|憤怒|打',
+      '0506|ムルソー|電気哀鳴|T|嫉妬|貫',
+      '0507|ムルソー|渇望-ミルカラ|W|色欲|貫',
+      '0508|ムルソー|粉砕される過去|W|怠惰|打',
+      '0509|ムルソー|着影揮刀|H|傲慢|斬',
+      // ホンル
+      '0601|ホンル|虚幻境|Z|憂鬱|打',
+      '0602|ホンル|桃色の欲望|T|色欲|貫',
+      '0603|ホンル|次元裂き|H|傲慢|斬',
+      '0604|ホンル|ソーダ|T|嫉妬|打',
+      '0605|ホンル|沸き立つ腐食|H|暴食|貫',
+      '0606|ホンル|低いなきごえ|T|怠惰|打',
+      '0607|ホンル|投げ縄|T|暴食|打',
+      '0608|ホンル|汚血泣涙|W|暴食|貫',
+      '0609|ホンル|寧ろ吾をなさん|H|傲慢|斬貫',
+      // ヒースクリフ
+      '0701|ヒースクリフ|死体袋|Z|嫉妬|打',
+      '0702|ヒースクリフ|電信柱|H|嫉妬|貫',
+      '0703|ヒースクリフ|AEDD|T|憂鬱|打',
+      '0704|ヒースクリフ|空即是色|H|色欲|打',
+      '0705|ヒースクリフ|ホリデイ|Z|暴食|打',
+      '0706|ヒースクリフ|拘束|W|憂鬱|打',
+      '0707|ヒースクリフ|凶弾|T|傲慢|貫',
+      '0708|ヒースクリフ|偏った慣性|H|怠惰|打',
+      '0709|ヒースクリフ|転入届|T|嫉妬|打',
+      // イシュメール
+      '0801|イシュメール|銛穿ち|Z|憂鬱|打',
+      '0802|イシュメール|桃色の欲望|T|色欲|貫',
+      '0803|イシュメール|紅炎殺|H|憤怒|貫打',
+      '0804|イシュメール|カポーテ|T|憤怒|打',
+      '0805|イシュメール|盲目|W|傲慢|貫',
+      '0806|イシュメール|羽ばたき|H|暴食|斬',
+      '0807|イシュメール|過ぎし日|T|憂鬱|斬',
+      '0808|イシュメール|クリスマスの悪夢|H|怠惰|打',
+      '0809|イシュメール|蝍蛆殺|Z|憂鬱|打',
+      '0810|イシュメール|海嘯の悲歌|H|憂鬱|打',
+      // ロージャ
+      '0901|ロージャ|投げられたもの|Z|傲慢|斬',
+      '0902|ロージャ|4本目のマッチの火|H|憤怒|斬',
+      '0903|ロージャ|氷の脚|T|憂鬱|打',
+      '0904|ロージャ|沸き立つ腐食|T|暴食|打貫',
+      '0905|ロージャ|執行|H|怠惰|斬打',
+      '0906|ロージャ|血色の欲望|W|色欲|斬',
+      '0907|ロージャ|呪いの釘|H|嫉妬|斬',
+      '0908|ロージャ|指定裁判|W|憤怒|貫',
+      '0909|ロージャ|夕焼けの中へ|Z|色欲|打',
+      // シンクレア
+      '1001|シンクレア|知識の木の枝|Z|暴食|斬',
+      '1002|シンクレア|迫り来る日|T|憤怒|打',
+      '1003|シンクレア|一生シチュー|T|色欲|打',
+      '1004|シンクレア|提灯|H|暴食|斬',
+      '1005|シンクレア|9章2節|H|色欲|打',
+      '1006|シンクレア|低いなきごえ|Z|憂鬱|打',
+      '1007|シンクレア|呪いの釘|T|嫉妬|貫',
+      '1008|シンクレア|汚血泣涙|W|暴食|貫',
+      '1009|シンクレア|ハーモニー|H|憤怒|斬',
+      // ウーティス
+      '1101|ウーティス|ト・パソス・マソス|Z|傲慢|貫',
+      '1102|ウーティス|黒い枝|H|暴食|貫',
+      '1103|ウーティス|空即是色|T|色欲|斬',
+      '1104|ウーティス|狐雨|T|暴食|貫',
+      '1105|ウーティス|ホリデイ|H|憤怒|打',
+      '1106|ウーティス|拘束|W|傲慢|打',
+      '1107|ウーティス|次元裂き|H|嫉妬|斬',
+      '1108|ウーティス|魔弾|H|傲慢|貫',
+      '1109|ウーティス|私はチョキを出すね、そっちは？|Z|嫉妬|斬',
+      // グレゴール
+      '1201|グレゴール|ある日突然|Z|怠惰|打',
+      '1202|グレゴール|まやかし|Z|暴食|打',
+      '1203|グレゴール|提灯|T|暴食|貫',
+      '1204|グレゴール|AEDD|H|憂鬱|打',
+      '1205|グレゴール|茨の花園|W|色欲|斬',
+      '1206|グレゴール|過ぎし日|T|憂鬱|貫打',
+      '1207|グレゴール|厳粛な哀悼|H|憂鬱|打',
+      '1208|グレゴール|クリスマスの悪夢|H|怠惰|斬',
+      '1209|グレゴール|輝かざる栄光|W|怠惰|斬',
+      '1210|グレゴール|転入届|T|嫉妬|打'
+    ];
+
+    // wikiwiki.jp/lcbwiki/ 鏡ダンジョン基準キーワード（火=火傷, 出=出血, 振=振動, 破=破裂, 沈=沈潜, 呼=呼吸, 充=充電, -=汎用）
+    const KW_SHORT_MAP = { '火': '火傷', '出': '出血', '振': '振動', '破': '破裂', '沈': '沈潜', '呼': '呼吸', '充': '充電' };
+
+    const ID_MD_KW = {
+      // 最新実装（15件）
+      '0817': '振充', '1018': '破呼', '0516': '破呼', '1217': '出充', '0117': '振充',
+      '1116': '振呼', '1017': '振呼', '0316': '振呼', '0717': '出充', '0617': '振充',
+      '1016': '出充', '0315': '振充', '0917': '振充', '0816': '出充', '0416': '振充',
+      // イサン
+      '0101': '沈', '0102': '破', '0103': '呼', '0104': '沈', '0105': '振', '0106': '破充',
+      '0107': '出呼', '0108': '沈', '0109': '出', '0110': '振沈', '0111': '破', '0112': '火',
+      '0113': '出呼', '0114': '振破', '0115': '沈呼', '0116': '破充',
+      // ファウスト
+      '0201': '-', '0202': '充', '0203': '破呼', '0204': '出', '0205': '-', '0206': '破',
+      '0207': '振', '0208': '出呼', '0209': '沈', '0210': '充', '0211': '火', '0212': '破',
+      '0213': '出呼', '0214': '沈呼', '0215': '出充', '0216': '火振',
+      // ドンキホーテ
+      '0301': '出', '0302': '破充', '0303': '呼', '0304': '出振', '0305': '-', '0306': '出',
+      '0307': '破', '0308': '呼', '0309': '振', '0310': '出', '0311': '火呼', '0312': '破沈充',
+      '0313': '破沈', '0314': '沈呼',
+      // 良秀
+      '0401': '呼', '0402': '破', '0403': '出', '0404': '出', '0405': '充', '0406': '振破呼',
+      '0407': '火', '0408': '呼', '0409': '振', '0410': '出充', '0411': '破', '0412': '出振',
+      '0413': '破呼', '0414': '振沈', '0415': '火出呼',
+      // ムルソー
+      '0501': '振', '0502': '火', '0503': '破充', '0504': '出', '0505': '振充', '0506': '出充',
+      '0507': '出', '0508': '出呼', '0509': '破', '0510': '沈', '0511': '破呼', '0512': '火振',
+      '0513': '出破', '0514': '火出', '0515': '出沈',
+      // ホンル
+      '0601': '破沈', '0602': '出', '0603': '出', '0604': '火', '0605': '破', '0606': '破充',
+      '0607': '出', '0608': '沈', '0609': '振', '0610': '破', '0611': '呼', '0612': '沈充',
+      '0613': '破呼', '0614': '出充', '0615': '出呼', '0616': '火呼',
+      // ヒースクリフ
+      '0701': '振', '0702': '呼', '0703': '出破充', '0704': '出', '0705': '破沈', '0706': '破',
+      '0707': '出呼', '0708': '振', '0709': '充', '0710': '沈', '0711': '呼', '0712': '出',
+      '0713': '破充', '0714': '火破', '0715': '火出', '0716': '火振',
+      // イシュメール
+      '0801': '振', '0802': '沈充', '0803': '呼', '0804': '振破', '0805': '振破', '0806': '火',
+      '0807': '振沈', '0808': '火出呼', '0809': '沈呼', '0810': '振', '0811': '出', '0812': '破呼',
+      '0813': '振沈', '0814': '火出', '0815': '出呼',
+      // ロージャ
+      '0901': '出', '0902': '出呼', '0903': '-', '0904': '出', '0905': '振充', '0906': '呼',
+      '0907': '沈', '0908': '火', '0909': '振', '0910': '破', '0911': '出破', '0912': '破呼',
+      '0913': '沈充', '0914': '沈充', '0915': '出沈', '0916': '火振',
+      // シンクレア
+      '1001': '破', '1002': '出呼', '1003': '振', '1004': '沈呼', '1005': '火出', '1006': '破',
+      '1007': '振', '1008': '呼', '1009': '火振', '1010': '振', '1011': '破', '1012': '出',
+      '1013': '火振', '1014': '火破', '1015': '出呼',
+      // ウーティス
+      '1101': '破', '1102': '呼', '1103': '沈', '1104': '破', '1105': '振', '1106': '呼',
+      '1107': '火', '1108': '沈', '1109': '出', '1110': '破充', '1111': '出', '1112': '破',
+      '1113': '振', '1114': '振沈', '1115': '火出',
+      // グレゴール
+      '1201': '破', '1202': '火', '1203': '破', '1204': '出', '1205': '振破充', '1206': '-',
+      '1207': '出呼', '1208': '出', '1209': '沈', '1210': '出破', '1211': '火', '1212': '破呼',
+      '1213': '出振', '1214': '火沈', '1215': '破充', '1216': '火振'
+    };
+
+    const EGO_MD_KW = {
+      // 最新実装（7件）
+      '0311': '振呼', '0811': '破呼', '0611': '呼充', '0510': '沈呼充', '0211': '沈呼充',
+      '0910': '振呼', '0610': '充',
+      // イサン
+      '0101': '-', '0102': '火', '0103': '-', '0104': '破充', '0105': '-', '0106': '沈',
+      '0107': '出呼', '0108': '火沈呼', '0109': '振沈',
+      // ファウスト
+      '0201': '-', '0202': '-', '0203': '出', '0204': '充', '0205': '火', '0206': '振',
+      '0207': '破', '0208': '呼', '0209': '火破', '0210': '火',
+      // ドンキホーテ
+      '0301': '出', '0302': '振沈', '0303': '破充', '0304': '火出', '0305': '出振', '0306': '充',
+      '0307': '出', '0308': '破', '0309': '破沈充', '0310': '出',
+      // 良秀
+      '0401': '火', '0402': '火', '0403': '-', '0404': '-', '0405': '振沈', '0406': '呼充',
+      '0407': '出', '0408': '呼', '0409': '火出呼',
+      // ムルソー
+      '0501': '-', '0502': '-', '0503': '-', '0504': '火振', '0505': '振', '0506': '充',
+      '0507': '出', '0508': '振', '0509': '出呼',
+      // ホンル
+      '0601': '沈', '0602': '-', '0603': '充', '0604': '振', '0605': '破', '0606': '振',
+      '0607': '出破', '0608': '破', '0609': '沈呼',
+      // ヒースクリフ
+      '0701': '-', '0702': '充', '0703': '充', '0704': '-', '0705': '火出振破沈呼充', '0706': '振沈',
+      '0707': '出沈呼', '0708': '振', '0709': '火充',
+      // イシュメール
+      '0801': '振', '0802': '-', '0803': '火', '0804': '火', '0805': '呼充', '0806': '出',
+      '0807': '沈', '0808': '振沈', '0809': '破沈', '0810': '振沈',
+      // ロージャ
+      '0901': '出', '0902': '火', '0903': '沈', '0904': '振', '0905': '-', '0906': '出',
+      '0907': '出', '0908': '火', '0909': '火出',
+      // シンクレア
+      '1001': '破', '1002': '-', '1003': '火', '1004': '破', '1005': '火', '1006': '沈',
+      '1007': '出', '1008': '破', '1009': '火出',
+      // ウーティス
+      '1101': '破', '1102': '出破', '1103': '-', '1104': '破沈呼', '1105': '-', '1106': '振',
+      '1107': '充', '1108': '火', '1109': '出',
+      // グレゴール
+      '1201': '火出振破沈', '1202': '出振', '1203': '破', '1204': '充', '1205': '-', '1206': '沈',
+      '1207': '沈', '1208': '振沈', '1209': '火振', '1210': '火充'
+    };
+
+    function expandMdKeywords(shortStr) {
+      if (!shortStr || shortStr === '-') return [];
+      const out = [];
+      for (const ch of String(shortStr)) {
+        if (KW_SHORT_MAP[ch] && !out.includes(KW_SHORT_MAP[ch])) out.push(KW_SHORT_MAP[ch]);
+      }
+      return out;
+    }
+
+    function parseKeywordsFromFields(kw1, kw2) {
+      const out = [];
+      const push = v => {
+        const s = String(v || '').trim();
+        if (s && s !== '汎用' && s !== 'その他' && !out.includes(s)) out.push(s);
+      };
+      push(kw1);
+      String(kw2 || '').split(/[/,、・\s]+/).forEach(push);
+      return out;
+    }
+
+    function getItemKeywords(item) {
+      if (Array.isArray(item.keywords)) return item.keywords;
+      return parseKeywordsFromFields(item.kw1, item.kw2);
+    }
+
+    function renderKeywordBadges(item) {
+      const kws = getItemKeywords(item);
+      if (kws.length === 0) {
+        return `<span class="text-[10px] font-medium px-1.5 py-0.5 rounded bg-[#262936] text-[#9b9dad] border border-[#363a4d]">汎用</span>`;
+      }
+      return kws.map(k => `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded text-white" style="background:${kwColor(k)}">${esc(k)}</span>`).join('');
+    }
+
+    function createSeedData() {
+      const identities = RAW_IDENTITIES.map(line => {
+        const [code, sinner, name, phys] = line.split('|');
+        const isBase = code.endsWith('01');
+        const kws = expandMdKeywords(ID_MD_KW[code]);
+        return {
+          id: 'id-' + code,
+          code,
+          sinner,
+          name,
+          rarity: isBase ? '0' : '000',
+          owned: false,
+          status: '未育成',
+          tier: '',
+          lv: 1,
+          kw1: kws[0] || '汎用',
+          kw2: kws.slice(1).join('/'),
+          keywords: kws,
+          phys: phys || '',
+          sinRes: '',
+          role: '',
+          memo: ''
+        };
+      });
+
+      const egos = RAW_EGOS.map(line => {
+        const [code, sinner, name, riskCode, affinity, phys] = line.split('|');
+        const kws = expandMdKeywords(EGO_MD_KW[code]);
+        return {
+          id: 'ego-' + code,
+          code,
+          sinner,
+          name,
+          risk: RISK_MAP[riskCode] || 'TETH',
+          owned: false,
+          status: '未育成',
+          tier: '',
+          kw1: kws[0] || '汎用',
+          kw2: kws.slice(1).join('/'),
+          keywords: kws,
+          affinity: affinity || '',
+          phys: phys || '',
+          use: code.endsWith('01') ? '基本E.G.O' : '',
+          resMemo: '',
+          memo: ''
+        };
+      });
+
+      return { identities, egos };
+    }
+
+    let state = {
+      tab: 'identities', // 'identities' | 'egos' | 'sync'
+      ownershipTab: 'unowned', // 'owned' | 'unowned'
+      data: createSeedData(),
+      gasUrl: '',
+      filterSearch: '',
+      filterSinner: '全員',
+      filterStatus: '',
+      filterKeyword: '',
+      filterAttr: '',
+      onlyUnverified: false,
+      editingId: null,
+      lastUndo: null
+    };
+
+    function backfillMdKeywords(data) {
+      let changed = false;
+      const applyMap = (list, map) => {
+        list.forEach(item => {
+          const masterKws = item.code && map[item.code] ? expandMdKeywords(map[item.code]) : null;
+          if (!Array.isArray(item.keywords)) {
+            const existingIsDefault = (!item.kw1 || item.kw1 === '汎用') && !item.kw2;
+            if (masterKws && existingIsDefault) {
+              item.keywords = masterKws;
+              item.kw1 = masterKws[0] || '汎用';
+              item.kw2 = masterKws.slice(1).join('/');
+            } else {
+              item.keywords = parseKeywordsFromFields(item.kw1, item.kw2);
+            }
+            changed = true;
+          }
+        });
+      };
+      applyMap(data.identities, ID_MD_KW);
+      applyMap(data.egos, EGO_MD_KW);
+      return changed;
+    }
+
+    function loadLocal() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.identities) && Array.isArray(parsed.egos)) {
+            const migrated = backfillMdKeywords(parsed);
+            state.data = parsed;
+            if (migrated) saveLocal();
+            const hasOwned = parsed.identities.some(x => x.owned) || parsed.egos.some(x => x.owned);
+            state.ownershipTab = hasOwned ? 'owned' : 'unowned';
+          }
+        }
+        state.gasUrl = localStorage.getItem(GAS_URL_KEY) || '';
+      } catch (e) {}
+    }
+
+    function saveLocal() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.data));
+      } catch (e) {}
+    }
+
+    function saveGasUrl(url) {
+      state.gasUrl = (url || '').trim();
+      try {
+        localStorage.setItem(GAS_URL_KEY, state.gasUrl);
+      } catch (e) {}
+    }
+
+    function showToast(msg, undoFn = null) {
+      const el = document.getElementById('toast');
+      const undoBtn = document.getElementById('btn-toast-undo');
+      document.getElementById('toast-msg').textContent = msg;
+      state.lastUndo = undoFn;
+      undoBtn.classList.toggle('hidden', !undoFn);
+      el.classList.remove('hidden');
+      clearTimeout(window.__tTimer);
+      window.__tTimer = setTimeout(() => {
+        el.classList.add('hidden');
+        state.lastUndo = null;
+      }, undoFn ? 4200 : 2600);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('コピーに失敗しました');
+      }
+      ta.remove();
+    }
+
+    function esc(s) {
+      return String(s ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function kwColor(name) {
+      const k = KEYWORDS.find(x => x.name === name);
+      return k ? k.color : '#4e5263';
+    }
+
+    function isUnverified(item) {
+      return String(item.sinner || '').includes('要確認') || String(item.name || '').includes('要確認') || String(item.memo || '').includes('要確認');
+    }
+
+    function normalizeKey(sinner, name) {
+      return (String(sinner || '').trim() + '|' + String(name || '').replace(/\s+/g, '').trim()).toLowerCase();
+    }
+
+    function getOwnedIdentities() {
+      return state.data.identities.filter(x => x.owned);
+    }
+
+    function getOwnedEgos() {
+      return state.data.egos.filter(x => x.owned);
+    }
+
+    // Filtered List
+    function getList() {
+      const source = state.tab === 'egos' ? state.data.egos : state.data.identities;
+      const wantOwned = state.ownershipTab === 'owned';
+      const q = state.filterSearch.trim().toLowerCase();
+
+      return source.filter(item => {
+        if (Boolean(item.owned) !== wantOwned) return false;
+        if (state.filterSinner !== '全員' && item.sinner !== state.filterSinner) return false;
+        if (wantOwned && state.filterStatus && item.status !== state.filterStatus) return false;
+        if (state.filterKeyword) {
+          const kws = getItemKeywords(item);
+          if (state.filterKeyword === '汎用') {
+            if (kws.length > 0) return false;
+          } else if (state.filterKeyword === 'その他') {
+            if (item.kw1 !== 'その他') return false;
+          } else {
+            if (!kws.includes(state.filterKeyword) && item.kw1 !== state.filterKeyword && !String(item.kw2 || '').includes(state.filterKeyword)) return false;
+          }
+        }
+        if (state.filterAttr) {
+          if (state.tab === 'egos') {
+            if (item.risk !== state.filterAttr && item.affinity !== state.filterAttr) return false;
+          } else {
+            if (!String(item.phys || '').includes(state.filterAttr)) return false;
+          }
+        }
+        if (state.onlyUnverified && !isUnverified(item)) return false;
+        if (q) {
+          const hay = [item.code, item.sinner, item.name, item.kw1, item.kw2, getItemKeywords(item).join(' '), item.phys, item.risk, item.role, item.use, item.memo, item.affinity].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    // Sync via GAS (Owned items only)
+    async function syncPush() {
+      if (!state.gasUrl) {
+        state.tab = 'sync';
+        renderAll();
+        showToast('先にGASウェブアプリURLを設定してください');
+        return;
+      }
+      const ownedIds = getOwnedIdentities();
+      const ownedEgos = getOwnedEgos();
+      setSyncLog('スプレッドシートへ送信中...');
+      try {
+        const res = await fetch(state.gasUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ identities: ownedIds, egos: ownedEgos })
+        });
+        const data = await res.json();
+        if (data && data.ok) {
+          setSyncLog(`同期完了：所持人格 ${data.savedIdentities}件 / 所持E.G.O ${data.savedEgos}件 をスプレッドシートへ反映しました。`);
+          showToast('スプレッドシートへ同期しました');
+        } else {
+          setSyncLog('同期エラー：' + (data?.error || '不明な応答'));
+          showToast('同期に失敗しました');
+        }
+      } catch (err) {
+        setSyncLog('通信に失敗しました。GASのデプロイ設定で「アクセスできるユーザー：全員」になっているか確認してください。すぐ貼り付けたい場合は下の「TSVでコピー」が使えます。');
+        showToast('GASへの接続に失敗しました');
+      }
+    }
+
+    async function syncPull() {
+      if (!state.gasUrl) {
+        showToast('先にGASウェブアプリURLを保存してください');
+        return;
+      }
+      setSyncLog('スプレッドシートから読み込み中...');
+      try {
+        const res = await fetch(state.gasUrl);
+        const data = await res.json();
+        if (data && data.ok && Array.isArray(data.identities)) {
+          const added = mergeCatalogFromWiki(
+            Array.isArray(data.catalogIdentities) ? data.catalogIdentities : [],
+            Array.isArray(data.catalogEgos) ? data.catalogEgos : []
+          );
+          mergeOwnedFromSheet(data.identities, Array.isArray(data.egos) ? data.egos : []);
+          saveLocal();
+          state.ownershipTab = 'owned';
+          renderAll();
+          const addNote = (added.ids + added.egos) > 0 ? `（wiki新規追加：人格+${added.ids} / E.G.O+${added.egos}）` : '';
+          setSyncLog(`読み込み完了：所持人格 ${getOwnedIdentities().length}件 / 所持E.G.O ${getOwnedEgos().length}件 を反映しました。${addNote}`);
+          showToast('スプレッドシートから読み込みました');
+        } else {
+          setSyncLog('読み込みエラー：スプレッドシートの形式を確認してください。');
+          showToast('読み込みに失敗しました');
+        }
+      } catch (err) {
+        setSyncLog('通信に失敗しました。URLとGASの公開設定（全員アクセス可）を確認してください。');
+        showToast('GASからの読み込みに失敗しました');
+      }
+    }
+
+    async function syncWikiCatalog() {
+      if (!state.gasUrl) {
+        state.tab = 'sync';
+        renderAll();
+        showToast('先にGASウェブアプリURLを保存してください');
+        return;
+      }
+      setSyncLog('GAS経由でwikiwikiから最新の人格・E.G.O一覧を取得中...');
+      try {
+        const sep = state.gasUrl.includes('?') ? '&' : '?';
+        const res = await fetch(state.gasUrl + sep + 'action=wiki');
+        const data = await res.json();
+        if (data && data.ok && Array.isArray(data.catalogIdentities)) {
+          const added = mergeCatalogFromWiki(data.catalogIdentities, Array.isArray(data.catalogEgos) ? data.catalogEgos : []);
+          saveLocal();
+          renderAll();
+          if (added.ids + added.egos > 0) {
+            setSyncLog(`wikiwiki同期完了：新人格 ${added.ids}件 / 新E.G.O ${added.egos}件 を「未所持」タブに追加しました。`);
+            showToast(`新規追加：人格+${added.ids} / E.G.O+${added.egos}`);
+          } else {
+            setSyncLog(`wikiwiki確認完了：全人格 ${data.catalogIdentities.length}件 / 全E.G.O ${(data.catalogEgos || []).length}件は最新状態です（新規追加なし）。`);
+            showToast('すでに最新状態です（新規追加なし）');
+          }
+        } else {
+          setSyncLog('wikiwiki取得エラー：' + (data?.error || 'GASコードが最新版に更新されているか確認してください。'));
+          showToast('wikiwikiからの取得に失敗しました');
+        }
+      } catch (err) {
+        setSyncLog('通信に失敗しました。最新のGASコードをデプロイ（全員アクセス可）したURLか確認してください。');
+        showToast('GASへの接続に失敗しました');
+      }
+    }
+
+    function mergeCatalogFromWiki(catIds, catEgos) {
+      let addedIds = 0;
+      let addedEgos = 0;
+      const existingIdKeys = new Set(state.data.identities.map(x => normalizeKey(x.sinner, x.name)));
+      const existingIdCodes = new Set(state.data.identities.map(x => x.code).filter(Boolean));
+      catIds.forEach(item => {
+        if (!item.sinner || !item.name) return;
+        const key = normalizeKey(item.sinner, item.name);
+        if (existingIdKeys.has(key) || (item.code && existingIdCodes.has(item.code))) return;
+        existingIdKeys.add(key);
+        if (item.code) existingIdCodes.add(item.code);
+        state.data.identities.unshift({
+          id: 'id-' + (item.code || Date.now() + '-' + addedIds),
+          code: item.code || '',
+          sinner: item.sinner,
+          name: item.name,
+          rarity: String(item.code || '').endsWith('01') ? '0' : '000',
+          owned: false,
+          status: '未育成',
+          tier: '',
+          lv: 1,
+          kw1: (Array.isArray(item.keywords) && item.keywords[0]) || item.kw1 || '汎用',
+          kw2: (Array.isArray(item.keywords) ? item.keywords.slice(1).join('/') : (item.kw2 || '')),
+          keywords: Array.isArray(item.keywords) ? item.keywords : parseKeywordsFromFields(item.kw1, item.kw2),
+          phys: item.phys || '',
+          sinRes: '',
+          role: '',
+          memo: 'wikiwiki自動追加'
+        });
+        addedIds++;
+      });
+
+      const existingEgoKeys = new Set(state.data.egos.map(x => normalizeKey(x.sinner, x.name)));
+      const existingEgoCodes = new Set(state.data.egos.map(x => x.code).filter(Boolean));
+      catEgos.forEach(item => {
+        if (!item.sinner || !item.name) return;
+        const key = normalizeKey(item.sinner, item.name);
+        if (existingEgoKeys.has(key) || (item.code && existingEgoCodes.has(item.code))) return;
+        existingEgoKeys.add(key);
+        if (item.code) existingEgoCodes.add(item.code);
+        state.data.egos.unshift({
+          id: 'ego-' + (item.code || Date.now() + '-' + addedEgos),
+          code: item.code || '',
+          sinner: item.sinner,
+          name: item.name,
+          risk: item.risk || 'TETH',
+          owned: false,
+          status: '未育成',
+          tier: '',
+          kw1: (Array.isArray(item.keywords) && item.keywords[0]) || item.kw1 || '汎用',
+          kw2: (Array.isArray(item.keywords) ? item.keywords.slice(1).join('/') : (item.kw2 || '')),
+          keywords: Array.isArray(item.keywords) ? item.keywords : parseKeywordsFromFields(item.kw1, item.kw2),
+          affinity: item.affinity || '',
+          phys: item.phys || '',
+          use: String(item.code || '').endsWith('01') ? '基本E.G.O' : '',
+          resMemo: '',
+          memo: 'wikiwiki自動追加'
+        });
+        addedEgos++;
+      });
+
+      return { ids: addedIds, egos: addedEgos };
+    }
+
+    function mergeOwnedFromSheet(sheetIds, sheetEgos) {
+      const idMap = new Map();
+      state.data.identities.forEach(item => {
+        item.owned = false;
+        idMap.set(normalizeKey(item.sinner, item.name), item);
+      });
+      sheetIds.forEach((row, idx) => {
+        const key = normalizeKey(row.sinner, row.name);
+        const existing = idMap.get(key);
+        if (existing) {
+          existing.owned = true;
+          existing.status = row.status || existing.status;
+          existing.tier = row.tier || '';
+          existing.lv = Number(row.lv) || 1;
+          if (row.kw1) existing.kw1 = row.kw1;
+          if (row.kw2) existing.kw2 = row.kw2;
+          if (row.phys) existing.phys = row.phys;
+          if (row.role) existing.role = row.role;
+          if (row.memo) existing.memo = row.memo;
+        } else {
+          state.data.identities.unshift({
+            id: 'id-sheet-' + idx + '-' + Date.now(),
+            code: '',
+            sinner: row.sinner || 'イサン',
+            name: row.name,
+            rarity: row.rarity || '000',
+            owned: true,
+            status: row.status || '未育成',
+            tier: row.tier || '',
+            lv: Number(row.lv) || 1,
+            kw1: row.kw1 || '汎用',
+            kw2: row.kw2 || '',
+            phys: row.phys || '',
+            sinRes: row.sinRes || '',
+            role: row.role || '',
+            memo: row.memo || ''
+          });
+        }
+      });
+
+      const egoMap = new Map();
+      state.data.egos.forEach(item => {
+        item.owned = false;
+        egoMap.set(normalizeKey(item.sinner, item.name), item);
+      });
+      sheetEgos.forEach((row, idx) => {
+        const key = normalizeKey(row.sinner, row.name);
+        const existing = egoMap.get(key);
+        if (existing) {
+          existing.owned = true;
+          existing.status = row.status || existing.status;
+          existing.tier = row.tier || '';
+          if (row.kw1) existing.kw1 = row.kw1;
+          if (row.affinity) existing.affinity = row.affinity;
+          if (row.use) existing.use = row.use;
+          if (row.memo) existing.memo = row.memo;
+        } else {
+          state.data.egos.unshift({
+            id: 'ego-sheet-' + idx + '-' + Date.now(),
+            code: '',
+            sinner: row.sinner || 'イサン',
+            name: row.name,
+            risk: row.risk || 'TETH',
+            owned: true,
+            status: row.status || '未育成',
+            tier: row.tier || '',
+            kw1: row.kw1 || '汎用',
+            affinity: row.affinity || '',
+            phys: '',
+            use: row.use || '',
+            resMemo: row.resMemo || '',
+            memo: row.memo || ''
+          });
+        }
+      });
+    }
+
+    function setSyncLog(text) {
+      const el = document.getElementById('sync-log');
+      el.textContent = text;
+      el.classList.remove('hidden');
+    }
+
+    // TSV & Gemini Prompt Export (Owned items)
+    function buildTsvIdentities() {
+      return getOwnedIdentities().map(x => [
+        x.sinner, x.name, x.rarity, x.status, x.tier, x.lv, x.kw1, x.kw2, x.phys, x.sinRes, x.role, x.memo
+      ].map(v => String(v ?? '').replace(/\t|\n/g, ' ')).join('\t')).join('\n');
+    }
+
+    function buildTsvEgos() {
+      return getOwnedEgos().map(x => [
+        x.sinner, x.name, x.risk, x.status, x.tier, x.kw1, x.affinity, x.use, x.resMemo, x.memo
+      ].map(v => String(v ?? '').replace(/\t|\n/g, ' ')).join('\t')).join('\n');
+    }
+
+    function buildGeminiPrompt() {
+      const ownedIds = getOwnedIdentities();
+      const ownedEgos = getOwnedEgos();
+      const idLines = ownedIds.map(x => {
+        const kws = getItemKeywords(x);
+        return `- ${x.sinner} / ${x.name} (Lv${x.lv}${x.tier ? '・同期' + x.tier : ''}, ${x.status}${kws.length ? ', ' + kws.join('/') : ''})`;
+      });
+      const egoLines = ownedEgos.map(x => {
+        const kws = getItemKeywords(x);
+        return `- ${x.sinner} / ${x.name} [${x.risk}${x.tier ? '・解析' + x.tier : ''}${kws.length ? '・' + kws.join('/') : ''}]`;
+      });
+      return `【リンバス手持ちリスト（更新版）】\n■所持人格（${ownedIds.length}件）\n${idLines.join('\n') || '（まだ選択されていません）'}\n\n■所持E.G.O（${ownedEgos.length}件）\n${egoLines.join('\n') || '（まだ選択されていません）'}\n\nこの手持ち前提で攻略を相談したいです：`;
+    }
+
+    // Renderers
+    function renderHeaderTabs() {
+      const map = [
+        ['tab-identities', 'identities'],
+        ['tab-egos', 'egos'],
+        ['tab-sync', 'sync']
+      ];
+      map.forEach(([id, key]) => {
+        const btn = document.getElementById(id);
+        const active = state.tab === key;
+        btn.className = `tap-btn px-2.5 sm:px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold flex items-center gap-1 ${
+          active ? 'bg-[#d9a441] text-[#101116]' : 'text-[#a5a7b8] hover:text-white'
+        }`;
+      });
+    }
+
+    function renderOwnershipTabs() {
+      const isEgo = state.tab === 'egos';
+      const source = isEgo ? state.data.egos : state.data.identities;
+      const ownedCount = source.filter(x => x.owned).length;
+      const unownedCount = source.length - ownedCount;
+
+      document.getElementById('count-owned').textContent = ownedCount;
+      document.getElementById('count-unowned').textContent = unownedCount;
+
+      const btnOwned = document.getElementById('subtab-owned');
+      const btnUnowned = document.getElementById('subtab-unowned');
+
+      const ownedActive = state.ownershipTab === 'owned';
+      btnOwned.className = `tap-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5 ${
+        ownedActive ? 'bg-[#2a5e42] text-[#e8fff1] shadow' : 'text-[#9ea0b0] hover:text-white'
+      }`;
+      btnUnowned.className = `tap-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5 ${
+        !ownedActive ? 'bg-[#35394d] text-[#f4ead5] shadow' : 'text-[#9ea0b0] hover:text-white'
+      }`;
+
+      const helperBar = document.getElementById('unowned-helper-bar');
+      const hasUnownedBase = source.some(x => !x.owned && String(x.code || '').endsWith('01'));
+      helperBar.classList.toggle('hidden', ownedActive || !hasUnownedBase);
+      document.getElementById('label-lcb-defaults').textContent = isEgo
+        ? '基本E.G.O(12種)を一括で所持へ'
+        : 'LCB初期人格(12人)を一括で所持へ';
+
+      document.getElementById('filter-status').classList.toggle('hidden', !ownedActive);
+      renderAttrFilterOptions();
+    }
+
+    function renderAttrFilterOptions() {
+      const sel = document.getElementById('filter-attr');
+      const isEgo = state.tab === 'egos';
+      const opts = isEgo
+        ? [
+            { v: '', t: '危険度/罪悪: すべて' },
+            { v: 'ZAYIN', t: 'ZAYIN' }, { v: 'TETH', t: 'TETH' }, { v: 'HE', t: 'HE' }, { v: 'WAW', t: 'WAW' },
+            { v: '憤怒', t: '憤怒' }, { v: '色欲', t: '色欲' }, { v: '怠惰', t: '怠惰' },
+            { v: '暴食', t: '暴食' }, { v: '憂鬱', t: '憂鬱' }, { v: '傲慢', t: '傲慢' }, { v: '嫉妬', t: '嫉妬' }
+          ]
+        : [
+            { v: '', t: '物理属性: すべて' },
+            { v: '斬', t: '斬撃' }, { v: '貫', t: '貫通' }, { v: '打', t: '打撃' }
+          ];
+      if (!opts.some(o => o.v === state.filterAttr)) state.filterAttr = '';
+      sel.innerHTML = opts.map(o => `<option value="${o.v}"${o.v === state.filterAttr ? ' selected' : ''}>${o.t}</option>`).join('');
+    }
+
+    function renderSummary() {
+      const ids = state.data.identities;
+      const egos = state.data.egos;
+      const ownedIds = ids.filter(x => x.owned).length;
+      const ownedEgos = egos.filter(x => x.owned).length;
+      const unverified = [...ids, ...egos].filter(x => x.owned && isUnverified(x)).length;
+
+      document.getElementById('summary-chips').innerHTML = `
+        <span class="px-2.5 py-1 rounded-lg bg-[#191b24] border border-[#2e3140] text-[#dcd9d0]">人格 所持 <strong class="text-[#98ebba]">${ownedIds}</strong> / ${ids.length}</span>
+        <span class="px-2.5 py-1 rounded-lg bg-[#191b24] border border-[#2e3140] text-[#dcd9d0]">E.G.O 所持 <strong class="text-[#98ebba]">${ownedEgos}</strong> / ${egos.length}</span>
+        ${unverified > 0 ? `<span class="px-2.5 py-1 rounded-lg bg-[#3a241b] border border-[#8a4d2c] text-[#f5be93]">要確認 ${unverified}件</span>` : ''}
+      `;
+
+      const badge = document.getElementById('sync-status-badge');
+      if (state.gasUrl) {
+        badge.textContent = 'URL設定済';
+        badge.className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-[#1f3a2b] text-[#98ebba] border border-[#376b4e]';
+      } else {
+        badge.textContent = 'URL未設定';
+        badge.className = 'px-2.5 py-1 rounded-full text-xs font-medium bg-[#252836] text-[#a7a9ba]';
+      }
+    }
+
+    function renderSinnerChips() {
+      const container = document.getElementById('sinner-chips');
+      const source = state.tab === 'egos' ? state.data.egos : state.data.identities;
+      const wantOwned = state.ownershipTab === 'owned';
+      const all = ['全員', ...SINNERS];
+
+      container.innerHTML = all.map(s => {
+        const active = state.filterSinner === s;
+        const cnt = source.filter(x => Boolean(x.owned) === wantOwned && (s === '全員' || x.sinner === s)).length;
+        return `<button data-sinner="${esc(s)}" class="tap-btn shrink-0 px-2.5 py-1 rounded-lg text-xs font-medium border ${
+          active ? 'bg-[#d9a441] text-[#101116] border-[#d9a441] font-bold' : 'bg-[#0f1014] text-[#b4b6c4] border-[#2e3140] hover:border-[#d9a441]/50'
+        }">${esc(s)} <span class="opacity-75 text-[10px]">(${cnt})</span></button>`;
+      }).join('');
+
+      container.querySelectorAll('button[data-sinner]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.filterSinner = btn.getAttribute('data-sinner');
+          renderRoster();
+        });
+      });
+
+      const unvBtn = document.getElementById('btn-only-unverified');
+      unvBtn.className = `tap-btn px-3 py-2 rounded-xl border text-xs font-medium ${
+        state.onlyUnverified
+          ? 'bg-[#42271b] border-[#d98541] text-[#ffd1a8]'
+          : 'border-[#2e3140] bg-[#0f1014] text-[#c7c5be] hover:border-[#d9a441]/60'
+      }`;
+      document.getElementById('btn-clear-search').classList.toggle('hidden', !state.filterSearch);
+    }
+
+    function renderRoster() {
+      renderOwnershipTabs();
+      renderSinnerChips();
+      const grid = document.getElementById('cards-grid');
+      const list = getList();
+      const isEgo = state.tab === 'egos';
+      const isOwnedTab = state.ownershipTab === 'owned';
+
+      if (list.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full py-12 text-center bg-[#171820] border border-[#2e3140] rounded-2xl text-sm text-[#8e90a0] space-y-2">
+            <p>${isOwnedTab ? `所持タブに該当する${isEgo ? 'E.G.O' : '人格'}がありません` : `未所持タブに該当する${isEgo ? 'E.G.O' : '人格'}がありません`}</p>
+            ${isOwnedTab ? `<p class="text-xs text-[#6f7282]">「未所持」タブから持っている${isEgo ? 'E.G.O' : '人格'}をタップして移動できます。</p>` : ''}
+          </div>`;
+        return;
+      }
+
+      if (!isOwnedTab) {
+        // Unowned Tab: Fast Tap-to-Own Cards
+        grid.innerHTML = list.map(item => {
+          const riskCls = RISK_STYLES[item.risk] || 'bg-[#2d233a] text-[#dfc2ff] border-[#4b3863]';
+          const affColor = AFFINITY_COLORS[item.affinity] || '#4e5263';
+          return `
+            <div data-card-id="${esc(item.id)}" class="bg-[#171922] hover:bg-[#1c1f2b] border border-[#2b2e3d] hover:border-[#d9a441]/60 rounded-2xl p-3.5 flex flex-col justify-between gap-3 transition-colors">
+              <div class="flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1.5 flex-wrap">
+                    <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-[#262938] text-[#e5e3dc]">${esc(item.sinner)}</span>
+                    ${renderKeywordBadges(item)}
+                    ${isEgo && item.risk ? `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border ${riskCls}">${esc(item.risk)}</span>` : ''}
+                    ${isEgo && item.affinity ? `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded text-white" style="background:${affColor}">${esc(item.affinity)}</span>` : ''}
+                    ${item.phys ? `<span class="text-[10px] font-medium px-1.5 py-0.5 rounded bg-[#232635] text-[#c5c7d4]">${esc(item.phys)}</span>` : ''}
+                    ${item.code ? `<span class="text-[10px] text-[#6d7082] font-mono">#${esc(item.code)}</span>` : ''}
+                  </div>
+                  <h3 class="mt-1.5 text-sm font-bold text-[#f4ead5] leading-snug break-words">${esc(item.name)}</h3>
+                </div>
+              </div>
+
+              <button data-act="toggle-owned" class="tap-btn w-full py-2 px-3 rounded-xl bg-[#213329] hover:bg-[#2a4536] border border-[#3a664e] text-xs font-bold text-[#a8ebc3] flex items-center justify-center gap-1.5">
+                <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                <span>所持タブへ移動</span>
+              </button>
+            </div>
+          `;
+        }).join('');
+      } else {
+        // Owned Tab: Full Tap-Based Training Controls
+        grid.innerHTML = list.map(item => {
+          const unv = isUnverified(item);
+          const statusCls = STATUS_STYLES[item.status] || STATUS_STYLES['未育成'];
+          const riskCls = RISK_STYLES[item.risk] || 'bg-[#2d233a] text-[#dfc2ff] border-[#4b3863]';
+          const affColor = AFFINITY_COLORS[item.affinity] || '#4e5263';
+          return `
+            <div data-card-id="${esc(item.id)}" class="bg-[#181a23] border ${unv ? 'border-[#8f552d]' : 'border-[#2e3140]'} rounded-2xl p-3.5 flex flex-col gap-2.5 shadow-sm">
+              <!-- Top Row -->
+              <div class="flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1.5 flex-wrap">
+                    <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-[#262938] text-[#e5e3dc]">${esc(item.sinner)}</span>
+                    ${renderKeywordBadges(item)}
+                    ${isEgo && item.risk ? `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border ${riskCls}">${esc(item.risk)}</span>` : ''}
+                    ${isEgo && item.affinity ? `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded text-white" style="background:${affColor}">${esc(item.affinity)}</span>` : ''}
+                    ${!isEgo && item.phys ? `<span class="text-[10px] font-medium px-1.5 py-0.5 rounded bg-[#232635] text-[#c5c7d4]">${esc(item.phys)}</span>` : ''}
+                    ${unv ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-[#4a2b19] text-[#ffbe85]">要確認</span>` : ''}
+                  </div>
+                  <h3 class="mt-1.5 text-sm font-bold text-[#f4ead5] leading-snug break-words">${esc(item.name)}</h3>
+                </div>
+                <div class="flex items-center gap-1 shrink-0">
+                  <button data-act="toggle-owned" class="tap-btn p-1.5 rounded-lg bg-[#2a2228] hover:bg-[#3d2930] text-[#d99a9a]" title="未所持へ戻す">
+                    <i data-lucide="undo-2" class="w-3.5 h-3.5"></i>
+                  </button>
+                  <button data-act="edit" class="tap-btn p-1.5 rounded-lg bg-[#232635] hover:bg-[#31354a] text-[#b4b6c4]" title="詳細を編集">
+                    <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Status & Tier Tap Row -->
+              <div class="flex items-center justify-between gap-2 flex-wrap pt-1 border-t border-[#252836]">
+                <button data-act="cycle-status" class="tap-btn px-2.5 py-1 rounded-lg border text-xs font-bold ${statusCls}" title="タップで育成状態を切替">
+                  ${esc(item.status || '未育成')} ↻
+                </button>
+
+                <div class="flex items-center gap-1">
+                  <span class="text-[10px] text-[#858796] mr-0.5">${isEgo ? '解析' : '同期'}</span>
+                  ${TIER_LIST.map(t => {
+                    const sel = item.tier === t;
+                    return `<button data-act="set-tier" data-val="${t}" class="tap-btn w-7 h-7 rounded-lg text-xs font-bold border ${
+                      sel ? 'bg-[#d9a441] text-[#101116] border-[#d9a441]' : 'bg-[#101117] text-[#8e90a0] border-[#2e3140] hover:border-[#d9a441]/50'
+                    }">${t}</button>`;
+                  }).join('')}
+                </div>
+              </div>
+
+              <!-- Level Quick Tap Row (Identities Only) -->
+              ${!isEgo ? `
+                <div class="flex items-center justify-between gap-1.5 flex-wrap">
+                  <div class="flex items-center gap-1">
+                    <button data-act="lv-delta" data-val="-1" class="tap-btn w-6 h-6 rounded-md bg-[#101117] border border-[#2e3140] text-xs text-[#c7c5be] hover:border-[#d9a441]">-</button>
+                    <span class="text-xs font-bold text-[#f4ead5] min-w-[44px] text-center">Lv ${Number(item.lv) || 1}</span>
+                    <button data-act="lv-delta" data-val="1" class="tap-btn w-6 h-6 rounded-md bg-[#101117] border border-[#2e3140] text-xs text-[#c7c5be] hover:border-[#d9a441]">+</button>
+                  </div>
+                  <div class="flex items-center gap-1">
+                    ${QUICK_LEVELS.map(lv => {
+                      const sel = Number(item.lv) === lv;
+                      return `<button data-act="set-lv" data-val="${lv}" class="tap-btn px-2 py-1 rounded-md text-[11px] font-semibold border ${
+                        sel ? 'bg-[#303952] text-[#b9d4ff] border-[#5b7ab8]' : 'bg-[#101117] text-[#8d90a0] border-[#2b2e3d] hover:text-white'
+                      }">${lv}</button>`;
+                    }).join('')}
+                  </div>
+                </div>
+              ` : `
+                <div class="text-[11px] text-[#9b9dad] flex items-center justify-between">
+                  <span>${item.phys ? '物理: ' + esc(item.phys) : ''}${item.use ? (item.phys ? ' / ' : '') + esc(item.use) : ''}</span>
+                </div>
+              `}
+
+              ${item.memo ? `<p class="text-[11px] text-[#8e90a0] truncate">${esc(item.memo)}</p>` : ''}
+            </div>
+          `;
+        }).join('');
+      }
+
+      // Delegate card actions
+      grid.querySelectorAll('[data-card-id]').forEach(card => {
+        const id = card.getAttribute('data-card-id');
+        const listRef = isEgo ? state.data.egos : state.data.identities;
+        const item = listRef.find(x => x.id === id);
+        if (!item) return;
+
+        card.querySelectorAll('[data-act]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const act = btn.getAttribute('data-act');
+            if (act === 'edit') {
+              openModal(item);
+              return;
+            }
+            if (act === 'toggle-owned') {
+              const prevOwned = Boolean(item.owned);
+              item.owned = !prevOwned;
+              saveLocal();
+              renderSummary();
+              renderRoster();
+              showToast(
+                item.owned ? `「${item.sinner} / ${item.name}」を所持へ移動しました` : `「${item.sinner} / ${item.name}」を未所持へ戻しました`,
+                () => {
+                  item.owned = prevOwned;
+                  saveLocal();
+                  renderSummary();
+                  renderRoster();
+                }
+              );
+              return;
+            }
+            if (act === 'cycle-status') {
+              const idx = STATUS_LIST.indexOf(item.status);
+              item.status = STATUS_LIST[(idx + 1) % STATUS_LIST.length];
+            } else if (act === 'set-tier') {
+              const val = btn.getAttribute('data-val');
+              item.tier = item.tier === val ? '' : val;
+            } else if (act === 'set-lv') {
+              item.lv = Number(btn.getAttribute('data-val'));
+            } else if (act === 'lv-delta') {
+              const next = (Number(item.lv) || 1) + Number(btn.getAttribute('data-val'));
+              item.lv = Math.max(1, Math.min(99, next));
+            }
+            saveLocal();
+            renderSummary();
+            renderRoster();
+          });
+        });
+      });
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    // Modal Logic
+    function openModal(item = null) {
+      const isEgo = state.tab === 'egos';
+      state.editingId = item ? item.id : null;
+
+      document.getElementById('modal-title').textContent = item
+        ? (isEgo ? 'E.G.Oを編集' : '人格を編集')
+        : (isEgo ? 'E.G.Oを追加' : '人格を追加');
+
+      document.getElementById('f-rank-label').textContent = isEgo ? '危険ランク' : 'レアリティ';
+      document.getElementById('f-name-label').textContent = isEgo ? 'E.G.O名' : '人格名';
+      document.getElementById('f-tier-label').textContent = isEgo ? '解析段階' : '同期段階';
+
+      const rankSelect = document.getElementById('f-rank');
+      const rankOpts = isEgo ? ['ZAYIN', 'TETH', 'HE', 'WAW', 'ALEPH'] : ['000', '00', '0'];
+      rankSelect.innerHTML = rankOpts.map(r => `<option value="${r}">${r}</option>`).join('');
+
+      document.getElementById('f-lv-wrap').classList.toggle('hidden', isEgo);
+      document.getElementById('f-affinity-wrap').classList.toggle('hidden', !isEgo);
+      document.getElementById('f-kw2-wrap').classList.remove('hidden');
+      document.getElementById('f-role-wrap').classList.toggle('hidden', !isEgo);
+      document.getElementById('f-id-extra').classList.toggle('hidden', isEgo);
+      document.getElementById('btn-delete-item').classList.toggle('hidden', !item);
+
+      document.getElementById('f-sinner').value = item?.sinner || 'イサン';
+      rankSelect.value = isEgo ? (item?.risk || 'HE') : (item?.rarity || '000');
+      document.getElementById('f-name').value = item?.name || '';
+      document.getElementById('f-status').value = item?.status || '未育成';
+      document.getElementById('f-tier').value = item?.tier || '';
+      document.getElementById('f-lv').value = item?.lv || 1;
+      document.getElementById('f-affinity').value = item?.affinity || '';
+      document.getElementById('f-kw1').value = item?.kw1 || '汎用';
+      document.getElementById('f-kw2').value = item?.kw2 || '';
+      document.getElementById('f-use').value = item?.use || '';
+      document.getElementById('f-phys').value = item?.phys || '';
+      document.getElementById('f-role').value = item?.role || '';
+      document.getElementById('f-memo').value = item?.memo || '';
+
+      document.getElementById('edit-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('edit-modal').classList.add('hidden');
+      state.editingId = null;
+    }
+
+    function renderAll() {
+      renderHeaderTabs();
+      renderSummary();
+      const isSync = state.tab === 'sync';
+      document.getElementById('view-roster').classList.toggle('hidden', isSync);
+      document.getElementById('view-sync').classList.toggle('hidden', !isSync);
+      document.getElementById('btn-open-add').classList.toggle('hidden', isSync);
+
+      if (!isSync) {
+        renderRoster();
+      } else {
+        document.getElementById('gas-url-input').value = state.gasUrl;
+      }
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function init() {
+      loadLocal();
+
+      // Populate static selects
+      const kwFilter = document.getElementById('filter-keyword');
+      const kwForm = document.getElementById('f-kw1');
+      KEYWORDS.forEach(k => {
+        kwFilter.insertAdjacentHTML('beforeend', `<option value="${k.name}">キーワード: ${k.name}</option>`);
+        kwForm.insertAdjacentHTML('beforeend', `<option value="${k.name}">${k.name}</option>`);
+      });
+
+      const sinnerForm = document.getElementById('f-sinner');
+      SINNERS.forEach(s => sinnerForm.insertAdjacentHTML('beforeend', `<option value="${s}">${s}</option>`));
+
+      const affForm = document.getElementById('f-affinity');
+      AFFINITIES.forEach(a => affForm.insertAdjacentHTML('beforeend', `<option value="${a}">${a || '未設定'}</option>`));
+
+      document.getElementById('gas-code-block').textContent = GAS_CODE;
+
+      // Primary tabs
+      document.getElementById('tab-identities').addEventListener('click', () => { state.tab = 'identities'; state.filterAttr = ''; renderAll(); });
+      document.getElementById('tab-egos').addEventListener('click', () => { state.tab = 'egos'; state.filterAttr = ''; renderAll(); });
+      document.getElementById('tab-sync').addEventListener('click', () => { state.tab = 'sync'; renderAll(); });
+
+      // Ownership sub-tabs
+      document.getElementById('subtab-owned').addEventListener('click', () => { state.ownershipTab = 'owned'; renderRoster(); });
+      document.getElementById('subtab-unowned').addEventListener('click', () => { state.ownershipTab = 'unowned'; renderRoster(); });
+
+      // Bulk-own LCB base identities / base E.G.O
+      document.getElementById('btn-own-lcb-defaults').addEventListener('click', () => {
+        const isEgo = state.tab === 'egos';
+        const source = isEgo ? state.data.egos : state.data.identities;
+        const targets = source.filter(x => !x.owned && String(x.code || '').endsWith('01'));
+        if (targets.length === 0) return;
+        targets.forEach(x => { x.owned = true; });
+        saveLocal();
+        renderSummary();
+        renderRoster();
+        showToast(`${isEgo ? '基本E.G.O' : 'LCB初期人格'} ${targets.length}件を所持へ移動しました`, () => {
+          targets.forEach(x => { x.owned = false; });
+          saveLocal();
+          renderSummary();
+          renderRoster();
+        });
+      });
+
+      // Toast undo
+      document.getElementById('btn-toast-undo').addEventListener('click', () => {
+        if (typeof state.lastUndo === 'function') {
+          const fn = state.lastUndo;
+          state.lastUndo = null;
+          document.getElementById('toast').classList.add('hidden');
+          fn();
+        }
+      });
+
+      // Filters
+      document.getElementById('filter-search').addEventListener('input', e => { state.filterSearch = e.target.value; renderRoster(); });
+      document.getElementById('btn-clear-search').addEventListener('click', () => {
+        state.filterSearch = '';
+        document.getElementById('filter-search').value = '';
+        renderRoster();
+      });
+      document.getElementById('filter-status').addEventListener('change', e => { state.filterStatus = e.target.value; renderRoster(); });
+      document.getElementById('filter-keyword').addEventListener('change', e => { state.filterKeyword = e.target.value; renderRoster(); });
+      document.getElementById('filter-attr').addEventListener('change', e => { state.filterAttr = e.target.value; renderRoster(); });
+      document.getElementById('btn-only-unverified').addEventListener('click', () => {
+        state.onlyUnverified = !state.onlyUnverified;
+        renderRoster();
+      });
+
+      // Top actions
+      document.getElementById('btn-open-add').addEventListener('click', () => openModal(null));
+      document.getElementById('btn-quick-push').addEventListener('click', syncPush);
+      document.getElementById('btn-copy-gemini').addEventListener('click', () => copyText(buildGeminiPrompt(), 'Gemini相談用リスト（所持分）をコピーしました'));
+
+      // Sync view actions
+      document.getElementById('btn-save-gas-url').addEventListener('click', () => {
+        const val = document.getElementById('gas-url-input').value.trim();
+        saveGasUrl(val);
+        renderSummary();
+        showToast(val ? 'GAS URLを保存しました' : 'GAS URLをクリアしました');
+      });
+      document.getElementById('btn-sync-push').addEventListener('click', syncPush);
+      document.getElementById('btn-sync-pull').addEventListener('click', syncPull);
+      document.getElementById('btn-sync-wiki').addEventListener('click', syncWikiCatalog);
+      document.getElementById('btn-copy-gas-code').addEventListener('click', () => copyText(GAS_CODE, 'GASコードをコピーしました'));
+      document.getElementById('btn-copy-tsv-id').addEventListener('click', () => {
+        const tsv = buildTsvIdentities();
+        if (!tsv) { showToast('所持タブに人格がありません'); return; }
+        copyText(tsv, '所持人格TSVをコピーしました（A2セルに貼付可）');
+      });
+      document.getElementById('btn-copy-tsv-ego').addEventListener('click', () => {
+        const tsv = buildTsvEgos();
+        if (!tsv) { showToast('所持タブにE.G.Oがありません'); return; }
+        copyText(tsv, '所持E.G.O TSVをコピーしました（A2セルに貼付可）');
+      });
+
+      document.getElementById('btn-export-json').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(state.data, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `limbus-roster-${new Date().toISOString().slice(0, 10)}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('JSONバックアップを保存しました');
+      });
+
+      document.getElementById('btn-import-json').addEventListener('click', () => document.getElementById('file-json-input').click());
+      document.getElementById('file-json-input').addEventListener('change', e => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result || ''));
+            if (!Array.isArray(parsed.identities)) throw new Error('invalid');
+            state.data = { identities: parsed.identities, egos: Array.isArray(parsed.egos) ? parsed.egos : [] };
+            saveLocal();
+            renderAll();
+            showToast('JSONから復元しました');
+          } catch (err) {
+            showToast('JSON形式が正しくありません');
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = '';
+      });
+
+      // Modal form
+      document.getElementById('btn-close-modal').addEventListener('click', closeModal);
+      document.getElementById('btn-cancel-modal').addEventListener('click', closeModal);
+      document.getElementById('btn-delete-item').addEventListener('click', () => {
+        if (!state.editingId) return;
+        if (state.tab === 'egos') {
+          state.data.egos = state.data.egos.filter(x => x.id !== state.editingId);
+        } else {
+          state.data.identities = state.data.identities.filter(x => x.id !== state.editingId);
+        }
+        saveLocal();
+        closeModal();
+        renderAll();
+        showToast('削除しました');
+      });
+
+      document.getElementById('item-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const isEgo = state.tab === 'egos';
+        const name = document.getElementById('f-name').value.trim();
+        if (!name) return;
+
+        if (isEgo) {
+          const obj = {
+            id: state.editingId || 'ego-' + Date.now(),
+            sinner: document.getElementById('f-sinner').value,
+            name,
+            risk: document.getElementById('f-rank').value,
+            status: document.getElementById('f-status').value,
+            tier: document.getElementById('f-tier').value,
+            kw1: document.getElementById('f-kw1').value,
+            kw2: document.getElementById('f-kw2').value.trim(),
+            keywords: parseKeywordsFromFields(document.getElementById('f-kw1').value, document.getElementById('f-kw2').value),
+            affinity: document.getElementById('f-affinity').value,
+            use: document.getElementById('f-use').value.trim(),
+            resMemo: '',
+            memo: document.getElementById('f-memo').value.trim()
+          };
+          if (state.editingId) {
+            const idx = state.data.egos.findIndex(x => x.id === state.editingId);
+            if (idx !== -1) state.data.egos[idx] = { ...state.data.egos[idx], ...obj };
+          } else {
+            obj.owned = state.ownershipTab === 'owned';
+            obj.code = '';
+            obj.phys = '';
+            state.data.egos.unshift(obj);
+          }
+        } else {
+          const obj = {
+            id: state.editingId || 'id-' + Date.now(),
+            sinner: document.getElementById('f-sinner').value,
+            name,
+            rarity: document.getElementById('f-rank').value,
+            status: document.getElementById('f-status').value,
+            tier: document.getElementById('f-tier').value,
+            lv: Math.max(1, Math.min(99, Number(document.getElementById('f-lv').value) || 1)),
+            kw1: document.getElementById('f-kw1').value,
+            kw2: document.getElementById('f-kw2').value.trim(),
+            keywords: parseKeywordsFromFields(document.getElementById('f-kw1').value, document.getElementById('f-kw2').value),
+            phys: document.getElementById('f-phys').value.trim(),
+            sinRes: '',
+            role: document.getElementById('f-role').value.trim(),
+            memo: document.getElementById('f-memo').value.trim()
+          };
+          if (state.editingId) {
+            const idx = state.data.identities.findIndex(x => x.id === state.editingId);
+            if (idx !== -1) state.data.identities[idx] = { ...state.data.identities[idx], ...obj };
+          } else {
+            obj.owned = state.ownershipTab === 'owned';
+            obj.code = '';
+            state.data.identities.unshift(obj);
+          }
+        }
+
+        saveLocal();
+        closeModal();
+        renderAll();
+        showToast(state.editingId ? '更新しました' : '追加しました');
+      });
+
+      renderAll();
+    }
+
+    window.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
