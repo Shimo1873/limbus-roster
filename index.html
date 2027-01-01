@@ -396,6 +396,7 @@
 
     const STATUS_LIST = ['主力', '育成済', '育成中', '未育成'];
     const TIER_LIST = ['Ⅰ', 'Ⅱ', 'Ⅲ', 'Ⅳ'];
+    const EGO_TIER_LIST = ['Ⅰ', 'Ⅱ', 'Ⅲ', 'Ⅳ', 'Ⅴ'];
     const QUICK_LEVELS = [1, 50, 55, 60, 65];
 
     const STATUS_STYLES = {
@@ -1857,7 +1858,7 @@ function jsonResponse_(obj) {
 
                 <div class="flex items-center gap-1">
                   <span class="text-[10px] text-[#858796] mr-0.5">${isEgo ? '解析' : '同期'}</span>
-                  ${TIER_LIST.map(t => {
+                  ${(isEgo ? EGO_TIER_LIST : TIER_LIST).map(t => {
                     const sel = item.tier === t;
                     return `<button data-act="set-tier" data-val="${t}" class="tap-btn w-7 h-7 rounded-lg text-xs font-bold border ${
                       sel ? 'bg-[#d9a441] text-[#101116] border-[#d9a441]' : 'bg-[#101117] text-[#8e90a0] border-[#2e3140] hover:border-[#d9a441]/50'
@@ -1871,7 +1872,10 @@ function jsonResponse_(obj) {
                 <div class="flex items-center justify-between gap-1.5 flex-wrap">
                   <div class="flex items-center gap-1">
                     <button data-act="lv-delta" data-val="-1" class="tap-btn w-6 h-6 rounded-md bg-[#101117] border border-[#2e3140] text-xs text-[#c7c5be] hover:border-[#d9a441]">-</button>
-                    <span class="text-xs font-bold text-[#f4ead5] min-w-[44px] text-center">Lv ${Number(item.lv) || 1}</span>
+                    <label class="flex items-center gap-0.5 bg-[#101117] border border-[#2e3140] focus-within:border-[#d9a441] rounded-md px-1.5 h-6">
+                      <span class="text-[11px] font-semibold text-[#9b9dad]">Lv</span>
+                      <input data-lv-input type="number" inputmode="numeric" min="1" max="99" value="${Number(item.lv) || 1}" aria-label="レベル" class="w-9 bg-transparent text-xs font-bold text-[#f4ead5] text-center focus:outline-none [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none" />
+                    </label>
                     <button data-act="lv-delta" data-val="1" class="tap-btn w-6 h-6 rounded-md bg-[#101117] border border-[#2e3140] text-xs text-[#c7c5be] hover:border-[#d9a441]">+</button>
                   </div>
                   <div class="flex items-center gap-1">
@@ -1943,6 +1947,21 @@ function jsonResponse_(obj) {
             renderRoster();
           });
         });
+
+        const lvInput = card.querySelector('[data-lv-input]');
+        if (lvInput) {
+          lvInput.addEventListener('focus', () => lvInput.select());
+          lvInput.addEventListener('keydown', e => {
+            if (e.key === 'Enter') lvInput.blur();
+          });
+          lvInput.addEventListener('change', () => {
+            const parsed = parseInt(lvInput.value, 10);
+            item.lv = Number.isFinite(parsed) ? Math.max(1, Math.min(99, parsed)) : 1;
+            saveLocal();
+            renderSummary();
+            renderRoster();
+          });
+        }
       });
 
       if (window.lucide) window.lucide.createIcons();
@@ -1964,6 +1983,10 @@ function jsonResponse_(obj) {
       const rankSelect = document.getElementById('f-rank');
       const rankOpts = isEgo ? ['ZAYIN', 'TETH', 'HE', 'WAW', 'ALEPH'] : ['000', '00', '0'];
       rankSelect.innerHTML = rankOpts.map(r => `<option value="${r}">${r}</option>`).join('');
+
+      const tierSelect = document.getElementById('f-tier');
+      const tierOpts = isEgo ? EGO_TIER_LIST : TIER_LIST;
+      tierSelect.innerHTML = '<option value="">未設定</option>' + tierOpts.map(t => `<option value="${t}">${t}</option>`).join('');
 
       document.getElementById('f-lv-wrap').classList.toggle('hidden', isEgo);
       document.getElementById('f-affinity-wrap').classList.toggle('hidden', !isEgo);
